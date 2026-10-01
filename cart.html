@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DueLittle Records · Cart</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap">
+  <link rel="stylesheet" href="hand-drawn.css">
+  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1 class="wavy" style="font-size:52px">Your Cart</h1>
+    <div class="two-col section" style="grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)" id="wrap">
+      <section id="lines"></section>
+      <aside>
+        <div class="summary" id="summary"></div>
+        <form class="summary" id="checkout" style="margin-top:20px">
+          <h2 class="wavy">Checkout</h2>
+          <label class="field">Name <input class="hd-input" name="name" required autocomplete="name"></label>
+          <label class="field">Email <input class="hd-input" name="email" type="email" required autocomplete="email"></label>
+          <label class="field" id="addrField">Shipping address <input class="hd-input" name="address" autocomplete="street-address"></label>
+          <p class="small muted">Demo store: no card is charged and nothing is sent anywhere. Your order is saved in this browser only.</p>
+          <button class="hd-btn hd-btn-3d" style="width:100%">Place order ✓</button>
+        </form>
+      </aside>
+    </div>
+    <div id="done"></div>
+  </main>
+
+  <script>
+    DM.header('Cart');
+    DM.playerBar();
+    const $ = (id) => document.getElementById(id);
+
+    function draw() {
+      const cart = DM.state.cart, t = DM.cartTotals();
+      $('lines').innerHTML = cart.length ? cart.map((l) => {
+        const a = DM.album(l.albumId), f = DM.FORMATS[l.format];
+        return `<div class="cart-line">
+          ${DM.coverHTML(a)}
+          <div><div class="title" style="font-size:24px;font-weight:700">${DM.esc(a.title)}</div>
+            <div class="small muted">${DM.esc(DM.artist(a.artist).name)} · ${f.icon} ${f.label} · ${DM.money(a.price[l.format])} each</div></div>
+          <div class="qty">${l.format === 'mp3' ? '<span class="small">download</span>'
+            : `<button data-q="${l.albumId}|${l.format}|${l.qty - 1}">−</button><b>${l.qty}</b><button data-q="${l.albumId}|${l.format}|${l.qty + 1}">+</button>`}</div>
+          <div style="text-align:right"><div class="price">${DM.money(a.price[l.format] * l.qty)}</div>
+            <button class="icon-btn small" data-q="${l.albumId}|${l.format}|0" title="Remove">✕ remove</button></div>
+        </div>`;
+      }).join('') : `<div class="empty">Your cart is empty. <a class="hd-link" href="shop.html">Go find a record →</a></div>`;
+
+      $('summary').innerHTML = `
+        <h2 class="wavy">Summary</h2>
+        <div class="row"><span>Items (${t.count})</span><span>${DM.money(t.sub)}</span></div>
+        <div class="row"><span>Shipping</span><span>${t.physical ? (t.shipping ? DM.money(t.shipping) : 'FREE') : 'none (MP3 only)'}</span></div>
+        <div class="row"><span>Tax (8.625%)</span><span>${DM.money(t.tax)}</span></div>
+        <div class="row total"><span>Total</span><span>${DM.money(t.total)}</span></div>
+        ${t.physical && t.sub < 50 && t.sub > 0 ? `<p class="small muted">Add ${DM.money(50 - t.sub)} more for free shipping.</p>` : ''}`;
+      $('checkout').style.display = cart.length ? '' : 'none';
+      $('addrField').style.display = t.physical ? '' : 'none';
+      $('checkout').address.required = t.physical;
+    }
+    $('lines').onclick = (e) => { const b = e.target.closest('[data-q]'); if (!b) return; const [id, f, q] = b.dataset.q.split('|'); DM.setQty(id, f, Number(q)); };
+
+    $('checkout').onsubmit = (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const order = DM.placeOrder({ name: fd.get('name'), email: fd.get('email') });
+      const mp3s = order.items.filter((l) => l.format === 'mp3');
+      $('wrap').style.display = 'none';
+      $('done').innerHTML = `
+        <section class="hero" style="margin-top:20px">
+          <div style="height:260px;display:flex;align-items:flex-end;overflow:hidden">${DM.robotHTML({ ...DM.artist('the-doodles'), act: 'is-jumping' }, 170)}</div>
+          <div style="flex:1;min-width:240px">
+            <h1>Thank you, ${DM.esc(order.name)}!</h1>
+            <p>Order <b>${order.id}</b> · total ${DM.money(order.totals.total)}. A receipt would go to ${DM.esc(order.email)}.</p>
+            ${mp3s.length ? `<p><b>Your downloads:</b> ${mp3s.map((l) => `<span class="chip">🎧 ${DM.esc(DM.album(l.albumId).title)}.zip</span>`).join(' ')}</p>` : ''}
+            ${order.totals.physical ? '<p>Your records & CDs ship in 2–4 days. 📦</p>' : ''}
+            <a class="hd-btn hd-btn-lav" href="shop.html">Keep shopping</a>
+          </div>
+        </section>`;
+    };
+    DM.on(draw);
+  </script>
+</body>
+</html>

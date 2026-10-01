@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DueLittle Records · Artists</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap">
+  <link rel="stylesheet" href="hand-drawn.css">
+  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <main id="page"></main>
+
+  <script>
+    DM.header('Dough-Bots');
+    DM.playerBar();
+    const page = document.getElementById('page');
+    const one = DM.artist(new URLSearchParams(location.search).get('id'));
+
+    if (!one) {
+      // all artists
+      page.innerHTML = `
+        <h1 class="wavy" style="font-size:52px">The Dough-Bots</h1>
+        <p>Every artist on DueLittle Records is a Dough-Bot: a little hand-drawn robot, rolled out of dough, with a song in its head. They're AI artists. Click one to meet them and hear their records.</p>
+        <div class="grid section" id="grid"></div>`;
+      document.getElementById('grid').innerHTML = DM.ARTISTS.map(DM.artistCard).join('');
+    } else {
+      // one artist profile
+      const albums = DM.artistAlbums(one.id);
+      const allIds = albums.flatMap((a) => DM.albumTracks(a.id).map((t) => t.id));
+      document.title = `DueLittle Records · ${one.name}`;
+      page.innerHTML = `
+        <a class="hd-link" href="artists.html">← all Dough-Bots</a>
+        <section class="hero" style="margin-top:14px">
+          <div style="height:330px;width:250px;flex:none;display:flex;align-items:flex-end;justify-content:center;padding-top:20px">${DM.robotHTML(one, 190)}</div>
+          <div style="flex:1;min-width:240px">
+            <div class="small">${one.instrument} ${DM.esc(one.role)}</div>
+            <h1>${DM.esc(one.name)}</h1>
+            <p>${DM.esc(one.bio)}</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <button class="hd-btn hd-btn-3d" id="playAll">▶ Play previews</button>
+              <span class="small muted" style="align-self:center">${albums.length} record${albums.length === 1 ? '' : 's'} · ${allIds.length} songs</span>
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2 class="wavy">Discography</h2></div>
+          <div class="grid" id="disc"></div>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2 class="wavy">Popular songs</h2></div>
+          <ul class="tracks" id="songs"></ul>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2 class="wavy">More Dough-Bots</h2></div>
+          <div class="grid" id="others"></div>
+        </section>`;
+      const disc = document.getElementById('disc');
+      disc.innerHTML = albums.map(DM.albumCard).join('');
+      DM.wireAlbumCards(disc);
+      const top = allIds.slice(0, 5);
+      const songs = document.getElementById('songs');
+      songs.innerHTML = top.map((id) => DM.trackRow(DM.track(id), top)).join('');
+      DM.wireTracks(songs);
+      document.getElementById('playAll').onclick = () => DM.playTrack(allIds[0], allIds);
+      document.getElementById('others').innerHTML = DM.ARTISTS.filter((a) => a.id !== one.id).slice(0, 4).map(DM.artistCard).join('');
+    }
+  </script>
+</body>
+</html>

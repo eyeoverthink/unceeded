@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DueLittle Records · Home</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap">
+  <link rel="stylesheet" href="hand-drawn.css">
+  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div style="flex:1;min-width:260px">
+        <p class="small" style="margin:0;transform:rotate(-1deg)">an AI record label · records · CDs · MP3s</p>
+        <h1>Music you can hold.</h1>
+        <p>Vinyl, CDs and instant MP3s from the Dough-Bots, the AI artists of DueLittle Records. Hit ▶ on any record for a 30-second preview.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="hd-btn hd-btn-3d" href="shop.html">🛍 Shop records</a>
+          <a class="hd-btn hd-btn-lav" href="artists.html">🍞 Meet the Dough-Bots</a>
+        </div>
+      </div>
+      <div class="band" id="band"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy">New single</h2></div>
+      <div class="single">
+        <img src="assets/single-cover.png" alt="Dough-Bots single cover">
+        <div>
+          <div class="small">The Dough-Bots · DueLittle Records · 2026</div>
+          <h2 style="font-size:46px;margin:4px 0">Rising Up (DueLittle Theme)</h2>
+          <p>The label's first song: little robots rolled out of dough, singing their way off the baking tray.</p>
+          <audio controls preload="metadata" src="assets/single-dough-bots.mp3"></audio>
+          <p class="ai-note">Made with AI on our own studio Mac: music by ACE-Step 1.5, cover by Z-Image Turbo. Lyrics and label: Vaughn Scott.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy">Meet the crew</h2><a class="hd-link" href="artists.html">all Dough-Bots →</a></div>
+      <img class="crew" src="assets/crew.png" alt="The Dough-Bots crew">
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy">New & hot</h2><a class="hd-link" href="shop.html">see everything →</a></div>
+      <div class="grid" id="featured"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy">Shop by format</h2></div>
+      <div class="grid" id="formats"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy">The Dough-Bots</h2><a class="hd-link" href="artists.html">all Dough-Bots →</a></div>
+      <div class="grid" id="artists"></div>
+    </section>
+
+    <p class="small muted" style="text-align:center">DueLittle Records is an AI record label by Vaughn Scott (EyeOverThink®). The Dough-Bots are AI artists: their songs and art are made with AI on our own studio Mac. Checkout is a preview; no payments are taken yet.</p>
+  </main>
+
+  <script>
+    DM.header('Home');
+    DM.playerBar();
+
+    // the house band: three robots with their instruments
+    document.getElementById('band').innerHTML = ['lavender-loop', 'ink-cloud', 'the-doodles'].map((id) => DM.robotHTML(DM.artist(id), 110)).join('');
+
+    const featured = document.getElementById('featured');
+    featured.innerHTML = DM.ALBUMS.filter((a) => a.tag).concat(DM.ALBUMS.filter((a) => !a.tag)).slice(0, 4).map(DM.albumCard).join('');
+    DM.wireAlbumCards(featured);
+
+    document.getElementById('formats').innerHTML = Object.entries(DM.FORMATS).map(([k, f]) => `
+      <a class="card" href="shop.html?format=${k}" style="text-align:center">
+        <div style="font-size:70px">${f.icon}</div>
+        <div class="title">${f.label}</div>
+        <div class="sub">${f.note}</div>
+        <div class="price">from ${DM.money(Math.min(...DM.ALBUMS.map((a) => a.price[k])))}</div>
+      </a>`).join('');
+
+    document.getElementById('artists').innerHTML = DM.ARTISTS.slice(0, 4).map(DM.artistCard).join('');
+  </script>
+</body>
+</html>

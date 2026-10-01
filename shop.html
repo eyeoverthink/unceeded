@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DueLittle Records · Shop</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap">
+  <link rel="stylesheet" href="hand-drawn.css">
+  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1 class="wavy" style="font-size:52px">Shop</h1>
+
+    <section class="section">
+      <div class="search-row">
+        <input class="hd-input" id="q" type="search" placeholder="search records, artists, songs…" autocomplete="off">
+        <select class="hd-input" id="sort" style="flex:none;font-size:22px">
+          <option value="new">Newest</option>
+          <option value="low">Price: low → high</option>
+          <option value="high">Price: high → low</option>
+          <option value="az">A → Z</option>
+        </select>
+      </div>
+      <div class="chips" id="formats"></div>
+      <div class="chips" id="genres"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy" id="heading">All records</h2><span class="small muted" id="count"></span></div>
+      <div class="grid" id="results"></div>
+    </section>
+  </main>
+
+  <script>
+    DM.header('Shop');
+    DM.playerBar();
+    const params = new URLSearchParams(location.search);
+    let format = params.get('format') || 'all';
+    let genre = params.get('genre') || 'All';
+    const q = document.getElementById('q'), sort = document.getElementById('sort');
+    const results = document.getElementById('results');
+    DM.wireAlbumCards(results);
+
+    const fmtChips = [['all', 'All formats'], ...Object.entries(DM.FORMATS).map(([k, f]) => [k, `${f.icon} ${f.label}`])];
+    const genres = ['All', ...new Set(DM.ALBUMS.map((a) => a.genre))];
+    function chips() {
+      document.getElementById('formats').innerHTML = fmtChips.map(([k, l]) => `<button class="chip ${k === format ? 'on' : ''}" data-f="${k}">${l}</button>`).join('');
+      document.getElementById('genres').innerHTML = genres.map((g) => `<button class="chip ${g === genre ? 'on' : ''}" data-g="${g}">${g}</button>`).join('');
+    }
+    document.getElementById('formats').onclick = (e) => { const b = e.target.closest('[data-f]'); if (b) { format = b.dataset.f; chips(); draw(); } };
+    document.getElementById('genres').onclick = (e) => { const b = e.target.closest('[data-g]'); if (b) { genre = b.dataset.g; chips(); draw(); } };
+
+    function draw() {
+      const s = q.value.trim().toLowerCase();
+      const priceOf = (a) => (format === 'all' ? a.price.mp3 : a.price[format]);
+      let list = DM.ALBUMS.filter((a) => {
+        const songs = DM.albumTracks(a.id).map((t) => t.name).join(' ');
+        const text = `${a.title} ${DM.artist(a.artist).name} ${a.genre} ${songs}`.toLowerCase();
+        return (genre === 'All' || a.genre === genre) && (!s || text.includes(s));
+      });
+      if (sort.value === 'low') list.sort((a, b) => priceOf(a) - priceOf(b));
+      if (sort.value === 'high') list.sort((a, b) => priceOf(b) - priceOf(a));
+      if (sort.value === 'az') list.sort((a, b) => a.title.localeCompare(b.title));
+      if (sort.value === 'new') list.sort((a, b) => b.year - a.year);
+
+      results.innerHTML = list.length ? list.map((a) => {
+        let html = DM.albumCard(a);
+        if (format !== 'all') html = html.replace(/from \$[\d.]+/, `${DM.FORMATS[format].label} ${DM.money(a.price[format])}`).replace('product.html?id=' + a.id, `product.html?id=${a.id}&format=${format}`);
+        return html;
+      }).join('') : '<div class="empty">No records match. Try another word or format!</div>';
+      document.getElementById('heading').textContent = format === 'all' ? 'All records' : DM.FORMATS[format].label + 's';
+      document.getElementById('count').textContent = `${list.length} record${list.length === 1 ? '' : 's'}`;
+    }
+    q.addEventListener('input', draw);
+    sort.addEventListener('change', draw);
+    chips(); draw();
+  </script>
+</body>
+</html>

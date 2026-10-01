@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DueLittle Records · Record</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap">
+  <link rel="stylesheet" href="hand-drawn.css">
+  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <main>
+    <div class="product">
+      <div>
+        <div id="cover"></div>
+        <a class="card" id="artistBox" style="margin-top:22px;display:flex;align-items:center;gap:16px"></a>
+      </div>
+      <div>
+        <div class="small" id="kicker"></div>
+        <h1 id="title" style="font-size:clamp(44px,7vw,68px)"></h1>
+        <p id="byline" style="margin:4px 0 0"></p>
+
+        <h3 style="margin-top:18px">Choose a format</h3>
+        <div class="formats" id="formats"></div>
+
+        <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+          <div class="qty" id="qtyBox"><button id="minus" aria-label="less">−</button><b id="qty">1</b><button id="plus" aria-label="more">+</button></div>
+          <button class="hd-btn hd-btn-3d" id="add">Add to Cart 🛒</button>
+          <button class="hd-btn" id="wish" title="Wishlist">♡ Wishlist</button>
+        </div>
+        <p class="small muted" id="note"></p>
+
+        <h2 class="wavy" style="margin-top:22px">Track list</h2>
+        <ul class="tracks" id="tracks"></ul>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="section-head"><h2 class="wavy" id="moreTitle">You might also like</h2></div>
+      <div class="grid" id="more"></div>
+    </section>
+  </main>
+
+  <script>
+    DM.header('Record');
+    DM.playerBar();
+    const p = new URLSearchParams(location.search);
+    const a = DM.album(p.get('id')) || DM.ALBUMS[0];
+    const ar = DM.artist(a.artist);
+    let format = DM.FORMATS[p.get('format')] ? p.get('format') : 'vinyl';
+    let qty = 1;
+    const $ = (id) => document.getElementById(id);
+    document.title = `DueLittle Records · ${a.title}`;
+
+    $('cover').innerHTML = DM.coverHTML(a, 'big');
+    $('kicker').textContent = `${a.genre} · ${a.year}${a.tag ? ' · ' + a.tag : ''}`;
+    $('title').textContent = a.title;
+    $('byline').innerHTML = `by <a class="hd-link" href="artists.html?id=${ar.id}">${DM.esc(ar.name)}</a> · ${DM.albumTracks(a.id).length} songs`;
+    $('artistBox').href = `artists.html?id=${ar.id}`;
+    $('artistBox').innerHTML = `<div style="height:160px;width:130px;flex:none;display:flex;align-items:flex-end;justify-content:center">${DM.robotHTML(ar, 100)}</div>
+      <div><div class="title">${DM.esc(ar.name)}</div><div class="sub">${ar.instrument} ${DM.esc(ar.role)}</div><div class="small">${DM.esc(ar.bio)}</div></div>`;
+
+    function drawFormats() {
+      $('formats').innerHTML = Object.entries(DM.FORMATS).map(([k, f]) => `
+        <button class="fmt ${k === format ? 'on' : ''}" data-f="${k}">
+          <span class="ico">${f.icon}</span><span><b>${f.label}</b><br><span class="small muted">${f.note}</span></span>
+          <span class="fp">${DM.money(a.price[k])}</span></button>`).join('');
+      $('qtyBox').style.visibility = format === 'mp3' ? 'hidden' : 'visible'; // one download per order
+      if (format === 'mp3') { qty = 1; $('qty').textContent = 1; }
+      $('note').textContent = format === 'mp3' ? 'MP3: download link appears right after checkout.' : 'Free shipping on orders over $50.';
+    }
+    $('formats').onclick = (e) => { const b = e.target.closest('[data-f]'); if (b) { format = b.dataset.f; drawFormats(); } };
+    $('minus').onclick = () => { qty = Math.max(1, qty - 1); $('qty').textContent = qty; };
+    $('plus').onclick = () => { qty = Math.min(9, qty + 1); $('qty').textContent = qty; };
+    $('add').onclick = () => DM.addToCart(a.id, format, qty);
+    $('wish').onclick = () => DM.wish(a.id);
+    DM.on(() => { $('wish').textContent = DM.state.wish.has(a.id) ? '♥ Wishlisted' : '♡ Wishlist'; });
+
+    const ids = DM.albumTracks(a.id).map((t) => t.id);
+    $('tracks').innerHTML = DM.albumTracks(a.id).map((t) => DM.trackRow(t, ids)).join('');
+    DM.wireTracks($('tracks'));
+
+    const more = DM.ALBUMS.filter((x) => x.id !== a.id).sort((x, y) => (y.artist === a.artist) - (x.artist === a.artist) || (y.genre === a.genre) - (x.genre === a.genre)).slice(0, 4);
+    $('more').innerHTML = more.map(DM.albumCard).join('');
+    DM.wireAlbumCards($('more'));
+    drawFormats();
+  </script>
+</body>
+</html>
