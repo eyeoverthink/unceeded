@@ -181,3 +181,58 @@ select.hd-input { font-size: 18px; padding: 2px 6px; }
 .crew { width: 100%; border: var(--hd-border); border-radius: var(--hd-radius); box-shadow: var(--hd-shadow); display: block; }
 .ai-note { font-size: 17px; color: #555; }
 @media (max-width: 760px) { .single { grid-template-columns: 1fr; } }
+
+/* green room — Dough-Bot chat, same ink-and-paper kit as the shop */
+#green-room { scroll-margin-top: 90px; }
+.chat {
+  background: #fff;
+  border: var(--hd-border);
+  border-radius: var(--hd-radius);
+  box-shadow: var(--hd-shadow);
+  padding: 14px;
+}
+.chat-log {
+  min-height: 180px;
+  max-height: 420px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 4px;
+}
+.bubble {
+  max-width: min(80%, 520px);
+  border: var(--hd-border);
+  border-radius: var(--hd-radius);
+  padding: 8px 14px;
+  font-size: 22px;
+  line-height: 1.25;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.bubble.bot { background: var(--hd-lavender); align-self: flex-start; box-shadow: 3px 3px 0 var(--hd-ink); transform: rotate(-0.4deg); }
+.bubble.user { background: var(--hd-star); align-self: flex-end; box-shadow: 3px 3px 0 var(--hd-ink); transform: rotate(0.4deg); }
+.bubble.note { align-self: center; max-width: 100%; background: transparent; border-style: dashed; box-shadow: none; font-size: 18px; color: #444; }
+.bubble.streaming { min-width: 3ch; min-height: 1.3em; }
+.bubble.streaming::after { content: '▍'; }
+.chat-form { display: flex; gap: 10px; align-items: center; }
+.chat-form .hd-input { flex: 1; width: auto; min-width: 0; font-size: 22px; }
+.chat-form .hd-btn { flex: none; }
+.chat-form .hd-input:disabled,
+.chat-form .hd-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.chat-clear { margin-top: 10px; background: none; border: none; cursor: pointer; font: inherit; padding: 0; }
+.chat-offline {
+  margin: 0;
+  padding: 16px;
+  text-align: center;
+  border: 3px dashed var(--hd-ink);
+  border-radius: var(--hd-radius);
+  color: #333;
+}
+.chat-roster { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 760px) {
+  .chat-form { flex-wrap: wrap; }
+  .chat-form .hd-btn { width: 100%; }
+  .bubble { max-width: 100%; }
+}
