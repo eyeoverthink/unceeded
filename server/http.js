@@ -23,6 +23,7 @@ const TYPES = {
   '.ico': 'image/x-icon',
   '.mp3': 'audio/mpeg',
   '.wav': 'audio/wav',
+  '.mp4': 'video/mp4',
   '.txt': 'text/plain; charset=utf-8',
 };
 
@@ -74,7 +75,7 @@ async function routeApi(req, res, url, deps) {
   }
   if (path === '/api/chat') return handleChat(req, res, deps);
   if (path === '/api/ar') return handleAr(req, res, deps);
-  if (path === '/api/studio') return notReady(req, res, 'POST', () => runStudio());
+  if (path === '/api/studio') return handleStudio(req, res, deps);
   if (path === '/api/receipts') return notReady(req, res, 'GET', () => deps.receipts.list());
   return sendJson(res, 404, { error: 'not_found', message: 'No booth route there.' });
 }
@@ -97,6 +98,78 @@ async function notReady(req, res, method, call) {
     throw error;
   }
   return sendJson(res, 501, { error: 'not_implemented', message: 'Not built yet.' });
+}
+
+async function handleStudio(req, res, deps) {
+  if (req.method !== 'POST') {
+    res.setHeader('Allow', 'POST');
+    return sendJson(res, 405, { error: 'method', message: 'Use POST.' });
+  }
+  let body;
+  try {
+    body = await readJson(req);
+  } catch (error) {
+    return sendJson(res, error.status || 400, { error: 'bad_request', message: error.message });
+  }
+  const release = resolveStudio(deps.personas, body);
+  if (release.error) return sendJson(res, release.error, { error: release.code, message: release.message });
+
+  const abort = new AbortController();
+  res.on('close', () => {
+    if (!res.writableEnded) abort.abort();
+  });
+  res.writeHead(200, {
+    'Content-Type': 'text/event-stream; charset=utf-8',
+    'Cache-Control': 'no-cache, no-transform',
+    Connection: 'keep-alive',
+    'X-Accel-Buffering': 'no',
+  });
+  const send = (event) => res.write(`data: ${JSON.stringify(event)}\n\n`);
+  try {
+    for await (const event of runStudio({
+      persona: release.persona,
+      album: release.album,
+      track: release.track,
+      brief: release.brief,
+      coverPrompt: release.coverPrompt,
+      llm: deps.llm,
+      config: deps.config,
+      signal: abort.signal,
+      receipts: deps.receipts,
+    })) {
+      if (abort.signal.aborted) return res.end();
+      send(event);
+    }
+  } catch (error) {
+    if (abort.signal.aborted) return res.end();
+    console.error(error);
+    send({ type: 'error', message: 'The studio stopped mid-take. The page is still here.' });
+  }
+  res.end();
+}
+
+function resolveStudio(personas, body) {
+  const artistId = typeof body.artistId === 'string' ? body.artistId.trim() : '';
+  const persona = personaById(personas, artistId);
+  if (!persona) return { error: 404, code: 'unknown_artist', message: 'No Dough-Bot with that id.' };
+  const brief = typeof body.brief === 'string' ? body.brief.replace(/\0/g, '').trim() : '';
+  if (brief.length > 800) return { error: 400, code: 'brief', message: 'Keep the brief under 800 characters.' };
+  const coverPrompt = typeof body.coverPrompt === 'string' ? body.coverPrompt.replace(/\0/g, '').trim() : '';
+  if (coverPrompt.length > 4000) return { error: 400, code: 'prompt', message: 'That cover prompt is too long.' };
+  const albumId = typeof body.albumId === 'string' ? body.albumId.trim() : '';
+  let album = null;
+  if (albumId) {
+    album = loadCatalog().find((item) => item.id === albumId) || null;
+    if (!album || album.artist !== persona.id) {
+      return { error: 400, code: 'album', message: 'That record is not by this Dough-Bot.' };
+    }
+  }
+  const track = typeof body.track === 'string' ? body.track.replace(/\0/g, '').trim() : '';
+  if (track.length > 80) return { error: 400, code: 'track', message: 'That track name is too long.' };
+  if (track && album && !album.songs.includes(track)) {
+    return { error: 400, code: 'track', message: 'That song is not on this record.' };
+  }
+  return { persona, album, track, brief, coverPrompt };
 }
 
 async function handleAr(req, res, deps) {

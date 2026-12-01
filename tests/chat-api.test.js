@@ -81,12 +81,12 @@ describe('mock chat API', () => {
     assert.equal((await chat({ artistId: 'ink-cloud', message: 'x'.repeat(2001) })).status, 400);
   });
 
-  test('stage 3 and 4 stay stubs; the A&R desk is no longer a 501', async () => {
+  test('stage 4 stays a stub; the studio answers instead of 501', async () => {
     const stages = await get('/api/stages');
-    assert.equal(stages.activeStage, 2);
-    assert.deepEqual(stages.stages.map((stage) => stage.status), ['active', 'active', 'stub', 'stub']);
+    assert.equal(stages.activeStage, 3);
+    assert.deepEqual(stages.stages.map((stage) => stage.status), ['active', 'active', 'active', 'stub']);
     assert.equal((await fetch(`${base}/api/ar`, { method: 'POST' })).status, 404);
-    assert.equal((await fetch(`${base}/api/studio`, { method: 'POST' })).status, 501);
+    assert.equal((await fetch(`${base}/api/studio`, { method: 'POST' })).status, 404);
     const receipts = await fetch(`${base}/api/receipts`);
     assert.equal(receipts.status, 501);
     const body = await receipts.json();
@@ -99,7 +99,7 @@ describe('static site stays a static site', () => {
     const home = await fetch(`${base}/`);
     assert.equal(home.status, 200);
     assert.match(await home.text(), /Music you can hold/);
-    for (const page of ['/shop.html', '/artists.html', '/product.html', '/cart.html', '/desk.html', '/chat.js', '/desk.js', '/app.js']) {
+    for (const page of ['/shop.html', '/artists.html', '/product.html', '/cart.html', '/desk.html', '/studio.html', '/chat.js', '/desk.js', '/studio.js', '/app.js']) {
       const res = await fetch(`${base}${page}`);
       assert.equal(res.status, 200, page);
     }

@@ -174,6 +174,7 @@
     if (!brief) return;
     busy = true;
     runBtn.disabled = true;
+    document.getElementById('desk-send')?.remove();
     buildBoard();
     phaseEl.textContent = 'Planner is writing the release plan.';
     const writing = new Set();
@@ -267,8 +268,30 @@
         ? `Signed off${event.revisionLoops ? ' after one revision' : ''}.`
         : 'The critic held the packet.';
       setState('critic', 'signed', 'signed');
+      if (event.approved) addStudioLink(event.packet);
     }
     if (event.type === 'error') phaseEl.textContent = event.message || 'The desk stopped.';
+  }
+
+  function addStudioLink(packet) {
+    document.getElementById('desk-send')?.remove();
+    const link = document.createElement('a');
+    link.id = 'desk-send';
+    link.className = 'hd-btn';
+    link.href = 'studio.html';
+    link.textContent = 'Send to Studio';
+    link.addEventListener('click', () => {
+      try {
+        sessionStorage.setItem('duelittle.studio', JSON.stringify({
+          artistId: artistSel.value,
+          albumId: albumSel.value,
+          track: trackSel.value,
+          brief: briefEl.value.trim(),
+          coverPrompt: packet?.outputs?.['cover-concept'] || '',
+        }));
+      } catch { /* private mode */ }
+    });
+    phaseEl.insertAdjacentElement('afterend', link);
   }
 
   function showOffline(text) {

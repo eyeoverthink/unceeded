@@ -1,4 +1,5 @@
 import { composeArMock } from './ar-mock.js';
+import { composeStudioIntro } from '../studio/script.js';
 
 /** Word-and-space chunks so concatenation equals the full reply. */
 export function* chunkText(text) {
@@ -52,7 +53,11 @@ export function createMockBackend({ streamMs = 0 } = {}) {
       return true;
     },
     async *stream(messages, ctx = {}) {
-      const text = ctx.agent ? composeArMock(ctx) : composeMockReply(ctx.persona, messages);
+      const text = ctx.agent === 'studio-voice'
+        ? composeStudioIntro(ctx)
+        : ctx.agent
+          ? composeArMock(ctx)
+          : composeMockReply(ctx.persona, messages);
       for (const part of chunkText(text)) {
         if (streamMs > 0) await delay(streamMs);
         yield part;

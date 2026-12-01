@@ -4,6 +4,11 @@ import { ROOT } from './paths.js';
 
 const BACKENDS = new Set(['ollama', 'mock']);
 
+function positive(value, fallback) {
+  const n = Number(value);
+  return Number.isFinite(n) && n > 0 ? n : fallback;
+}
+
 /** Fill process.env from .env without overriding variables that are already set. */
 export function loadDotEnv(path = join(ROOT, '.env')) {
   if (!existsSync(path)) return;
@@ -41,9 +46,15 @@ export function getConfig() {
     memoryTurns: Number.isFinite(memoryTurns) && memoryTurns > 0 ? memoryTurns : 8,
     mockStreamMs: Number.isFinite(mockStreamMs) && mockStreamMs > 0 ? mockStreamMs : 0,
     studio: {
-      comfyUrl: process.env.COMFYUI_URL || 'http://127.0.0.1:8188',
+      comfyUrl: (process.env.COMFYUI_URL || 'http://127.0.0.1:8188').replace(/\/$/, ''),
+      comfyCkpt: process.env.COMFYUI_CKPT || 'sd_xl_base_1.0.safetensors',
+      comfyPollMs: positive(process.env.COMFYUI_POLL_MS, 1000),
+      comfyTimeoutMs: positive(process.env.COMFYUI_TIMEOUT_MS, 120000),
       piperBin: process.env.PIPER_BIN || 'piper',
       piperModel: process.env.PIPER_MODEL || '',
+      ffmpegBin: process.env.FFMPEG_BIN || 'ffmpeg',
+      teaserSeconds: positive(process.env.STUDIO_TEASER_SECONDS, 4),
+      assetsDir: process.env.STUDIO_ASSETS_DIR || join(ROOT, 'generated-assets'),
     },
   };
 }
