@@ -167,7 +167,7 @@
   const coverHTML = (al, extra = '') => `<div class="cover ${extra}" style="background:${al.color}">${al.emoji}</div>`;
 
   function header(active) {
-    const links = [['index.html', 'Home'], ['shop.html', 'Shop'], ['artists.html', 'Dough-Bots'], ['product.html', 'Record'], ['cart.html', 'Cart']];
+    const links = [['index.html', 'Home'], ['shop.html', 'Shop'], ['artists.html', 'Dough-Bots'], ['desk.html', 'A&R'], ['product.html', 'Record'], ['cart.html', 'Cart']];
     document.body.insertAdjacentHTML('afterbegin', `
       <header class="topbar">
         <a class="logo" href="index.html"><img class="logo-img" src="assets/logo.png" alt=""> DueLittle Records</a>

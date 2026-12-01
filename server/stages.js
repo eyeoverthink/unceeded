@@ -1,10 +1,10 @@
 import { AR_AGENTS } from './agents/ar-desk.js';
 import { STUDIO_JOBS } from './agents/studio.js';
 
-/** Public description of the four-stage booth. Only stage 1 answers for real. */
+/** Public description of the four-stage booth. Stages 1 and 2 answer for real. */
 export function describeStages(config) {
   return {
-    activeStage: 1,
+    activeStage: 2,
     stages: [
       {
         id: 1,
@@ -18,8 +18,8 @@ export function describeStages(config) {
         id: 2,
         key: 'ar-desk',
         name: 'A&R desk',
-        status: 'stub',
-        summary: 'A planner fans a brief out to bio, cover-concept, and promo-copy specialists. A critic signs off. Steps stream to the UI.',
+        status: 'active',
+        summary: 'A planner fans a brief out to bio, cover-concept, and promo-copy specialists. A critic may send one revision, then signs off. Steps stream to the desk.',
         agents: AR_AGENTS,
         route: 'POST /api/ar',
       },

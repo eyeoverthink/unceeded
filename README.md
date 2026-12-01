@@ -6,7 +6,7 @@ An AI record label by Vaughn Scott (EyeOverThink®). The artists are the **Dough
 - First single: *Rising Up (DueLittle Theme)*, made with ACE-Step 1.5 (MIT) on our studio Mac; art by Z-Image Turbo (Apache 2.0)
 - Hand-drawn kit + CSS robots by Vaughn Scott
 
-The HTML pages still open on their own. Chat is an extra booth on the Dough-Bots page. If that booth is down, the shop, the player, and the artist pages keep working and the green room says it is offline.
+The HTML pages still open on their own. Chat is a booth on the Dough-Bots page, and the A&R desk is a live multi-agent release plan. If that booth is down, the shop, the player, and the artist pages keep working and the desk says it is offline.
 
 ## Run the site
 
@@ -16,7 +16,7 @@ You need Node 18 or newer. There are no npm dependencies. The server is Node's b
 npm start
 ```
 
-Then open <http://localhost:5317>. The Dough-Bot booth is on [Artists](http://localhost:5317/artists.html). Default port is **5317**.
+Then open <http://localhost:5317>. Talk to a Dough-Bot on [Artists](http://localhost:5317/artists.html). Watch a release get planned on the [A&R desk](http://localhost:5317/desk.html). Default port is **5317**.
 
 ### With Ollama (local model, no API key)
 
@@ -30,7 +30,7 @@ npm start
 
 `OLLAMA_BASE_URL` defaults to `http://localhost:11434` and `OLLAMA_MODEL` defaults to `llama3.2`. Change either in `.env`. Do not commit `.env`. There is no paid API and no key to paste.
 
-If Ollama is not running, the pages still load. The green room says the studio brain is asleep.
+If Ollama is not running, the pages still load. The green room and the A&R desk say the studio brain is asleep.
 
 ### With the mock booth (no model)
 
@@ -66,22 +66,41 @@ npm test
 
 ```
 agents/personas.json     Dough-Bot name, voice, backstory. Add a character by adding an object.
+agents/ar-roles.json     Planner, bio, cover concept, promo, critic. Prompts live here.
+agents/catalog.json      Records and tracks the desk can plan.
 server/index.js          one command: static files + /api
 server/llm/              ollama | mock, same stream() interface
 server/agents/character  stage 1 chat
-server/agents/ar-desk    stage 2 stub
+server/agents/ar-desk    stage 2 release desk
 server/agents/studio     stage 3 stub
-server/receipts.js       stage 4 stub (every reply already calls append)
+server/receipts.js       stage 4 stub (every model output already calls append)
 server/memory.js         short-term transcript, per artist and session
 chat.js                  green room on artists.html
+desk.js                  A&R desk on desk.html
 ```
 
-Stage 1 is the only live stage. `GET /api/stages` describes all four. `POST /api/ar`, `POST /api/studio`, and `GET /api/receipts` answer **501** until those stages are filled in. They share the LLM stream, the SSE framing, and the receipt hook, so later work does not have to rewire the page.
+Stages 1 and 2 are live. `GET /api/stages` describes all four. `POST /api/studio` and `GET /api/receipts` answer **501** until those stages are filled in. They share the LLM stream, the SSE framing, and the receipt hook.
 
-1. **Characters (this stage).** `POST /api/chat` with `{ artistId, message, sessionId }` streams `session`, `delta`, and `done` events. Memory is the last few turns for that session, in the server process. The browser also keeps the visible transcript in `localStorage`. Clearing the chat deletes both.
-2. **A&R desk.** A planner, then bio / cover concept / promo copy in parallel, then a critic who signs off. The stub in `server/agents/ar-desk.js` is the event shape those steps will stream.
-3. **Studio.** Cover art from local ComfyUI SDXL (`COMFYUI_URL`), a short video teaser, and a Piper TTS intro. No network calls yet.
-4. **Verified receipts.** `append()` already runs after each reply and returns an empty signature. The real log will be an Ed25519-signed hash chain, viewable from `GET /api/receipts`. The signing key stays on the machine and is never committed.
+### A&R desk
+
+`POST /api/ar` with `{ artistId, albumId, track, brief }` streams the packet:
+
+1. **Planner** writes the plan and assigns the three tasks.
+2. **Bio, cover concept, and promo** run in parallel. The cover concept is an SDXL prompt for the later ComfyUI job.
+3. **Critic** scores them. It can send revision notes back once. The next critic pass signs off. There is no second loop.
+
+Events are `step-start`, `delta`, `step-done` (agent name, role, and `ms`), then `revise` if needed, then `done`. On the mock booth the promo one-liner leaves the track title out, the critic sends it back, and the rewrite leads with the title. `MOCK_STREAM_MS=40` makes that easy to watch.
+
+```bash
+curl -N -X POST http://localhost:5317/api/ar \
+  -H 'content-type: application/json' \
+  -d '{"artistId":"lavender-loop","albumId":"moon-tapes","track":"Crescent Nap","brief":"late-night single for the cassette crowd"}'
+```
+
+1. **Characters.** `POST /api/chat` with `{ artistId, message, sessionId }` streams `session`, `delta`, and `done` events. Memory is the last few turns for that session, in the server process. The browser also keeps the visible transcript in `localStorage`. Clearing the chat deletes both.
+2. **A&R desk.** Planner, then bio / cover concept / promo copy in parallel, then a critic with one revision cap. Each output calls `receipts.append()`.
+3. **Studio.** Cover art from local ComfyUI SDXL (`COMFYUI_URL`), a short video teaser, and a Piper TTS intro. No network calls yet. The cover card on the desk is the prompt that job will use.
+4. **Verified receipts.** `append()` already runs after each chat reply and each desk output, and returns an empty signature. The real log will be an Ed25519-signed hash chain, viewable from `GET /api/receipts`. The signing key stays on the machine and is never committed.
 
 Chat API, short version:
 

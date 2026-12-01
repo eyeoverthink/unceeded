@@ -1,3 +1,5 @@
+import { composeArMock } from './ar-mock.js';
+
 /** Word-and-space chunks so concatenation equals the full reply. */
 export function* chunkText(text) {
   const parts = text.match(/\s+|\S+/g) || [];
@@ -49,8 +51,8 @@ export function createMockBackend({ streamMs = 0 } = {}) {
     async ready() {
       return true;
     },
-    async *stream(messages, { persona } = {}) {
-      const text = composeMockReply(persona, messages);
+    async *stream(messages, ctx = {}) {
+      const text = ctx.agent ? composeArMock(ctx) : composeMockReply(ctx.persona, messages);
       for (const part of chunkText(text)) {
         if (streamMs > 0) await delay(streamMs);
         yield part;

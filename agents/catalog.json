@@ -1,0 +1,9 @@
+[
+  { "id": "moon-tapes", "title": "Moon Tapes", "artist": "lavender-loop", "songs": ["Crescent Nap", "Tape Hiss Lullaby", "Night Desk", "Moonlit Margins"] },
+  { "id": "sketchbook", "title": "Sketchbook Sessions", "artist": "lavender-loop", "songs": ["Warm Up Lines", "Eraser Crumbs", "Final Draft", "Coffee Stain"] },
+  { "id": "star-bits", "title": "Star Bits", "artist": "pixel-puddle", "songs": ["Level One", "Coin Rain", "Boss Theme (Nice)", "Save Point"] },
+  { "id": "robot-dance", "title": "Robot Dance Club", "artist": "bolt-bloop", "songs": ["Beep Boop Bounce", "Antenna Groove", "Glow Off", "Jump x15"] },
+  { "id": "paper-rain", "title": "Paper Rain", "artist": "ink-cloud", "songs": ["Drizzle", "Folded Clouds", "Wet Ink"] },
+  { "id": "cart-wheels", "title": "Cart Wheels", "artist": "the-doodles", "songs": ["Add To Cart", "Checkout Chorus", "Free Shipping", "Receipt"] },
+  { "id": "squeaky-joints", "title": "Squeaky Joints", "artist": "rust-riff", "songs": ["Oil Change", "Loose Bolt", "Feedback Loop", "Encore.exe"] }
+]

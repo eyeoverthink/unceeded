@@ -59,7 +59,11 @@
     const sub = document.createElement('div');
     sub.className = 'small muted';
     sub.textContent = `${artist.instrument} ${artist.role}`;
-    titles.append(title, sub);
+    const plan = document.createElement('a');
+    plan.className = 'hd-link';
+    plan.href = `desk.html?artist=${encodeURIComponent(artist.id)}`;
+    plan.textContent = 'Plan a release';
+    titles.append(title, sub, plan);
     const status = document.createElement('span');
     status.className = 'small muted';
     status.id = 'chat-status';
