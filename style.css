@@ -288,6 +288,12 @@ select.hd-input { font-size: 18px; padding: 2px 6px; }
   font-size: 18px;
 }
 .desk-time { margin-top: 8px; font-size: 16px; color: #555; }
+.desk-status.fallback { background: #ffd0e4; }
+.studio-preview { margin-top: 10px; display: grid; gap: 8px; }
+.studio-preview img,
+.studio-preview video { width: 100%; border: var(--hd-border); border-radius: 10px; background: #fff; }
+.studio-preview audio { width: 100%; }
+#desk-send { margin: 0 0 14px; }
 @media (max-width: 760px) {
   .desk-form, .desk-row { grid-template-columns: 1fr; }
   .desk-brief { grid-column: auto; }
