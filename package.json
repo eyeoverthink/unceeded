@@ -1,0 +1,14 @@
+{
+  "name": "duelittle-records",
+  "private": true,
+  "type": "module",
+  "description": "DueLittle Records — static Dough-Bot storefront plus a local character-agent booth.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "start:mock": "LLM_BACKEND=mock node server/index.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
