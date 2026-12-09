@@ -89,3 +89,4 @@ footer.u-foot { border-top: 1px solid var(--u-line); color: var(--u-muted); font
 blockquote.pull { margin: 18px 0; padding: 4px 0 4px 22px; border-left: 4px solid var(--u-rust); }
 blockquote.pull p { font-family: var(--u-serif); font-size: 1.35rem; color: var(--u-brown); margin: 0 0 6px; }
 blockquote.pull footer { font-size: .85rem; max-width: 80ch; }
+.video video { width: 100%; height: auto; display: block; background: #1d1610; border-radius: 3px; }
