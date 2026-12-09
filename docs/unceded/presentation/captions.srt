@@ -1,0 +1,367 @@
+1
+00:00:00,000 --> 00:00:02,182
+Hi everyone, I'm Vaughn Scott.
+
+2
+00:00:02,357 --> 00:00:04,678
+My final project is called Unceded.
+
+3
+00:00:04,853 --> 00:00:08,509
+It's a six-track audio project, with a liner-notes booklet,
+
+4
+00:00:08,533 --> 00:00:10,680
+about land, law, and LandBack.
+
+5
+00:00:11,134 --> 00:00:13,525
+I want to walk you through the question I started with,
+
+6
+00:00:13,584 --> 00:00:17,542
+the history behind it, my sources, how I'm building the project,
+
+7
+00:00:17,636 --> 00:00:19,980
+and how I'm trying to do it respectfully.
+
+8
+00:00:20,379 --> 00:00:23,339
+Here's the question that kept coming up for me this semester.
+
+9
+00:00:23,630 --> 00:00:26,682
+If the United States used the law to take Native land,
+
+10
+00:00:26,811 --> 00:00:28,784
+can the law be used to give it back?
+
+11
+00:00:29,145 --> 00:00:31,617
+My research question is: how did U.S.
+
+12
+00:00:31,617 --> 00:00:36,005
+law turn Native homelands into property only the United States could take,
+
+13
+00:00:36,296 --> 00:00:38,942
+and can the same legal tools bring land back?
+
+14
+00:00:39,907 --> 00:00:43,099
+My thesis is that land return is the correction of a legal
+
+15
+00:00:43,099 --> 00:00:46,187
+fiction, and it works when Native nations lead it.
+
+16
+00:00:46,420 --> 00:00:49,205
+So for me, land return is not charity.
+
+17
+00:00:49,229 --> 00:00:50,482
+It's a correction.
+
+18
+00:00:51,868 --> 00:00:54,630
+We started this class with the Doctrine of Discovery,
+
+19
+00:00:54,863 --> 00:00:58,021
+and what stayed with me is that land wasn't only taken by
+
+20
+00:00:58,021 --> 00:00:59,402
+soldiers and settlers.
+
+21
+00:00:59,693 --> 00:01:01,236
+It was taken on paper.
+
+22
+00:01:01,783 --> 00:01:05,021
+In Johnson v. M'Intosh, in 1823,
+
+23
+00:01:05,115 --> 00:01:08,585
+Chief Justice Marshall wrote discovery into American property law.
+
+24
+00:01:08,876 --> 00:01:10,977
+Tribes could keep living on their land,
+
+25
+00:01:11,071 --> 00:01:13,485
+but they could only sell it to the United States.
+
+26
+00:01:13,846 --> 00:01:18,756
+Track 1, "Discovery," covers that, from the papal bulls to that case.
+
+27
+00:01:20,709 --> 00:01:24,412
+Track 2, "Removal Road," is the 1830s:
+
+28
+00:01:24,645 --> 00:01:28,267
+the Indian Removal Act, and the removal of the Muscogee Creek and
+
+29
+00:01:28,267 --> 00:01:29,149
+the Cherokee.
+
+30
+00:01:31,010 --> 00:01:34,062
+Track 3, "Allotment," is the Dawes Act,
+
+31
+00:01:34,086 --> 00:01:37,081
+which broke reservations into individual parcels.
+
+32
+00:01:37,627 --> 00:01:41,761
+Tribal land fell from about 138 million acres to about
+
+33
+00:01:41,761 --> 00:01:44,384
+48 million by 1934.
+
+34
+00:01:45,765 --> 00:01:47,192
+Then the story turns.
+
+35
+00:01:47,425 --> 00:01:52,476
+Track 4, "We Hold the Rock," is about termination and relocation bringing
+
+36
+00:01:52,476 --> 00:01:56,388
+Native people to the Bay Area, and the occupation of Alcatraz by
+
+37
+00:01:56,388 --> 00:02:00,695
+Indians of All Tribes from 1969 to 1971,
+
+38
+00:02:00,719 --> 00:02:03,620
+which SF State student Richard Oakes helped lead.
+
+39
+00:02:05,481 --> 00:02:09,986
+Track 5, "Hold Them to Their Word," is McGirt v. Oklahoma,
+
+40
+00:02:09,986 --> 00:02:13,538
+in 2020, where the Court held the Creek reservation was never
+
+41
+00:02:13,538 --> 00:02:17,044
+disestablished, because Congress never clearly said so.
+
+42
+00:02:17,497 --> 00:02:20,609
+That's the turning point: the law can also be made to keep
+
+43
+00:02:20,609 --> 00:02:21,595
+its promises.
+
+44
+00:02:23,548 --> 00:02:26,160
+Track 6, "Shuumi," brings it home.
+
+45
+00:02:26,706 --> 00:02:30,584
+In 2019 the City of Eureka signed a deed returning about
+
+46
+00:02:30,584 --> 00:02:34,078
+200 acres of Tuluwat Island to the Wiyot Tribe.
+
+47
+00:02:34,369 --> 00:02:37,899
+Here in the East Bay, the Sogorea Te' Land Trust uses a
+
+48
+00:02:37,899 --> 00:02:41,556
+land trust and a voluntary Shuumi Land Tax to bring land back
+
+49
+00:02:41,556 --> 00:02:43,343
+into Lisjan Ohlone care.
+
+50
+00:02:43,731 --> 00:02:46,087
+I'm doing this as a music and audio project.
+
+51
+00:02:46,378 --> 00:02:49,640
+I make music, and I think sound can carry this history in
+
+52
+00:02:49,640 --> 00:02:52,996
+a way a paper can't, because the listener feels the change from
+
+53
+00:02:52,996 --> 00:02:54,342
+one era to the next.
+
+54
+00:02:55,004 --> 00:02:59,079
+The project is six short tracks, about three to four minutes each,
+
+55
+00:02:59,138 --> 00:03:01,936
+and each one is tied to one moment in the history of
+
+56
+00:03:01,936 --> 00:03:05,058
+Native land and law, from Discovery to LandBack.
+
+57
+00:03:05,419 --> 00:03:08,623
+Every track comes with about a page of liner notes that explain
+
+58
+00:03:08,623 --> 00:03:12,500
+the history, cite the sources, and point to the Native people and
+
+59
+00:03:12,500 --> 00:03:13,962
+nations at the center of it.
+
+60
+00:03:14,416 --> 00:03:18,596
+The final version is the audio files plus a liner-notes booklet as
+
+61
+00:03:18,596 --> 00:03:21,451
+a PDF, with a full bibliography.
+
+62
+00:03:21,847 --> 00:03:24,261
+My sources are annotated in my report.
+
+63
+00:03:25,226 --> 00:03:28,964
+For the legal backbone, I'm using Robert Miller's book on the Doctrine
+
+64
+00:03:28,964 --> 00:03:32,307
+of Discovery, and the primary sources themselves:
+
+65
+00:03:32,482 --> 00:03:38,147
+Johnson v. M'Intosh, McGirt v. Oklahoma, and the Vatican's 2023 statement
+
+66
+00:03:38,147 --> 00:03:39,760
+repudiating the doctrine.
+
+67
+00:03:40,214 --> 00:03:43,964
+Roxanne Dunbar-Ortiz gives me the big frame from the side of Native
+
+68
+00:03:43,964 --> 00:03:48,595
+nations. Troy Johnson's history is my main source for Alcatraz.
+
+69
+00:03:49,049 --> 00:03:52,927
+For Track 6, I'm leaning on the Sogorea Te' Land Trust's own
+
+70
+00:03:52,927 --> 00:03:57,141
+history and an interview with Corrina Gould in Nonprofit Quarterly,
+
+71
+00:03:57,374 --> 00:03:59,567
+Beth Rose Middleton's Trust in the Land,
+
+72
+00:03:59,696 --> 00:04:02,168
+and the documentary The Land Returns.
+
+73
+00:04:02,549 --> 00:04:05,067
+I want this project to center Native voices,
+
+74
+00:04:05,092 --> 00:04:08,156
+not mine. So there are some firm rules.
+
+75
+00:04:08,389 --> 00:04:10,745
+The tracks will not use Native songs,
+
+76
+00:04:10,746 --> 00:04:13,067
+drums, or ceremonial sounds.
+
+77
+00:04:13,428 --> 00:04:16,201
+Native words are used only with citation.
+
+78
+00:04:16,655 --> 00:04:20,485
+Native voices come in through cited words and public archives,
+
+79
+00:04:20,486 --> 00:04:24,514
+like the National Park Service's oral histories of the Alcatraz occupation,
+
+80
+00:04:24,689 --> 00:04:27,381
+and through people already speaking for their own land,
+
+81
+00:04:27,614 --> 00:04:31,700
+in sources like The Land Returns and the Sogorea Te' Land Trust.
+
+82
+00:04:32,154 --> 00:04:35,393
+I credit every source, and I would only do an interview with
+
+83
+00:04:35,393 --> 00:04:36,274
+permission.
+
+84
+00:04:36,669 --> 00:04:38,584
+So, to bring it back to the question.
+
+85
+00:04:38,817 --> 00:04:40,465
+Land was taken on paper.
+
+86
+00:04:40,640 --> 00:04:45,410
+Discovery, removal, allotment, and termination were all built on that idea.
+
+87
+00:04:45,771 --> 00:04:48,673
+LandBack uses the same paperwork in reverse:
+
+88
+00:04:48,906 --> 00:04:52,051
+deeds, trusts, treaties, and court rulings.
+
+89
+00:04:52,226 --> 00:04:55,477
+But those tools only work when Native nations are the ones directing
+
+90
+00:04:55,477 --> 00:04:58,959
+them. That's my thesis, and that's what Unceded is about.
+
+91
+00:04:59,192 --> 00:05:03,754
+The final audio files and liner-notes booklet are due December 15.
+
+92
+00:05:03,929 --> 00:05:06,344
+Thank you, and I'm happy to take questions.

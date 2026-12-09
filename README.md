@@ -1,12 +1,95 @@
-# DueLittle Records
+# DueLittle Records presents *Unceded*
 
-## Unceded (AIS 460 final project)
+**Unceded: Six Tracks on Land, Law, and LandBack** is the final project of Vaughn D. Scott (eyeoverthink® Productions) for **AIS 460-01: Power and Politics in American Indian History**, taught by **Dr. Baligh Ben Taleb** at **San Francisco State University**, Fall 2026. It's a six-track audio project with a liner-notes booklet, a website, and a recorded class presentation. It's released here on DueLittle Records, Vaughn's AI record label, whose original store and Dough-Bots pages are documented [further down](#the-label-site).
 
-The label's current release is **Unceded: Six Tracks on Land, Law, and LandBack**, Vaughn Scott's final project for AIS 460-01: Power and Politics in American Indian History (Dr. Baligh Ben Taleb, San Francisco State University, Fall 2026). Start at [`unceded/index.html`](unceded/index.html), which the home page features at the top.
+- **Start here:** [`unceded/index.html`](unceded/index.html) (the album page). The label home page, `index.html`, features it at the top.
+- **Presentation video:** [`docs/unceded/presentation/unceded-presentation-720p.mp4`](docs/unceded/presentation/unceded-presentation-720p.mp4) (5:07, with captions)
+- **Liner-notes booklet:** [`docs/unceded/booklet/unceded-liner-notes.pdf`](docs/unceded/booklet/unceded-liner-notes.pdf) ([Markdown](docs/unceded/booklet/unceded-liner-notes.md))
+- **Image credits:** [`images/CREDITS.md`](images/CREDITS.md)
 
-- `unceded/` holds the album page, one page per track (liner notes, player, period images), `sources.html`, and `credits.html`. Plain HTML and CSS with one small script; it does not use the store's `app.js`, and every page also opens straight from the file.
-- `audio/01-discovery.mp3` … `audio/06-shuumi.mp3` are the tracks. If a file is missing, its player says "Audio coming Dec 15."
-- `images/illustrations/` holds the illustrations made for this project. `images/archival/` holds public-domain and openly licensed historical images. `images/manifest.json` (mirrored in `images/manifest.js` so the pages work offline) lists each file's title, creator, date, source, archive ID, and license, and `images/CREDITS.md` has the same list as text.
+## Research question and thesis
+
+**Research question.** How did U.S. law turn Native homelands into property only the United States could take, and can the same legal tools bring land back?
+
+**Thesis.** Land return is the correction of a legal fiction, and it works when Native nations lead it.
+
+Land was not only taken by soldiers and settlers. It was taken on paper. In *Johnson v. M'Intosh* (1823), Chief Justice Marshall wrote discovery into American property law: tribes could keep living on their land, but they could only sell it to the United States. Removal, allotment, and termination were all built on that idea. LandBack uses the same paperwork in reverse, through deeds, trusts, treaties, and court rulings, and those tools only work when Native nations are the ones directing them.
+
+## The six tracks
+
+| # | Track | Era | Length | What it covers | Page |
+|---|---|---|---|---|---|
+| 1 | Discovery | 1452–1823 | 3:20 | Papal bulls, then *Johnson v. M'Intosh* makes discovery U.S. law; tribes are left a "right of occupancy" | [`01-discovery.html`](unceded/01-discovery.html) |
+| 2 | Removal Road | 1830s | 3:00 | The Indian Removal Act (1830); Muscogee (Creek) and Cherokee removal; the Creek treaty promises | [`02-removal-road.html`](unceded/02-removal-road.html) |
+| 3 | Allotment | 1887–1934 | 2:26 | The Dawes Act breaks up reservations; tribal land falls from about 138 million acres to about 48 million by 1934 | [`03-allotment.html`](unceded/03-allotment.html) |
+| 4 | We Hold the Rock | 1969–1971 | 3:20 | Termination and relocation; Indians of All Tribes occupy Alcatraz; Richard Oakes and SF State students | [`04-we-hold-the-rock.html`](unceded/04-we-hold-the-rock.html) |
+| 5 | Hold Them to Their Word | 2020 | 3:20 | *McGirt v. Oklahoma*: the Creek reservation was never disestablished | [`05-hold-them-to-their-word.html`](unceded/05-hold-them-to-their-word.html) |
+| 6 | Shuumi | 2011–now | 3:20 | The Sogorea Te' encampment (2011), the land trust and Shuumi Land Tax (2015); Eureka returns Tuluwat Island to the Wiyot by deed (2019) | [`06-shuumi.html`](unceded/06-shuumi.html) |
+
+Total running time: 18:46. Track 3 may be replaced with a new take later; dropping a new `audio/03-allotment.mp3` in with the same name is enough.
+
+## Ethics statement
+
+From the liner notes:
+
+1. **No Native songs or ceremonial sounds.** The tracks do not borrow, sample, or imitate Native songs, drums, flutes, chants, or ceremonial sounds.
+2. **Native words only with citation.** When Native people's words appear, in the audio or in the notes, they come from a public, cited source.
+3. **Credit every source.** Every source is in the bibliography ([`unceded/sources.html`](unceded/sources.html)).
+4. **Interviews only with permission.** No new interviews were recorded for this project.
+
+> I am not Native, and this project is not a claim to speak for any Native nation. It is my attempt, as a student and a musician, to show what I learned about how land was taken by law and how Native nations are using law to bring it back.
+
+**Images:** there are no AI-generated images of Native people. The seven project illustrations show no people. The archival images are real historical documents, maps, portraits, and photographs that are public domain or openly licensed, and their captions name people only as the source names them. No image shows a ceremony, a sacred object, a burial, or victims of violence.
+
+## AI credits
+
+From the liner notes: music and vocals on all six tracks were generated with ElevenLabs Music (model `eleven_music_v2_5`). Every voice on the recordings is AI-generated; no human performer is on them. Every generation prompt told the model to use no Native music or ceremonial sounds of any kind. The lyrics and spoken-word text were drafted with AI assistance from the project report and public sources, then edited by Vaughn. In Track 4 the narrator reads one line from the 1969 Indians of All Tribes proclamation; those are their words, cited in the bibliography. The illustrations were made for this project with AI image tools. They are not archival photos.
+
+The presentation narration is AI-generated (ElevenLabs). Per-track prompts and running times are in [`docs/unceded/audio-notes/tracklist.md`](docs/unceded/audio-notes/tracklist.md), and the lyrics are in [`lyrics.md`](docs/unceded/audio-notes/lyrics.md).
+
+## Image credits
+
+- 7 **illustrations made for this project** (`images/illustrations/`, web size; full resolution in `docs/unceded/illustrations/` with [`captions.md`](docs/unceded/illustrations/captions.md)).
+- 19 **archival images** (`images/archival/`) from the Library of Congress, the National Archives, the National Park Service, the Metropolitan Museum of Art, the Bureau of American Ethnology, and Wikimedia Commons, all public domain, CC0, CC BY, or CC BY-SA.
+
+Each file's title, creator, date, source URL, archive ID, and license are in [`images/CREDITS.md`](images/CREDITS.md) and [`images/manifest.json`](images/manifest.json), and the [credits page](unceded/credits.html) shows them. CC BY-SA images are shared under the same license.
+
+## View or run it
+
+- **With the server** (Node 18+, no npm dependencies): `npm start`, then open <http://localhost:5317/unceded/index.html>. `npm run start:mock` also works and needs no local model.
+- **Without a server:** open `unceded/index.html` in a browser. Every Unceded page, including the players, the video, and the credits table, works from the file. (Chrome blocks caption files on `file:` pages, so the video plays without captions that way; use the server, or the MP4, which carries them.)
+
+## Folder map
+
+```
+unceded/                    the Unceded site
+  index.html                album page: question, thesis, tracks, statement, ethics, presentation, booklet
+  01-discovery.html … 06-shuumi.html   one page per track: illustration, liner notes, player, archival images
+  sources.html              annotated bibliography and additional sources
+  credits.html              audio/AI credits and the image table (rendered from images/manifest.js)
+  unceded.css, unceded.js   styles; audio fallback and credits table
+  feature.css               the Unceded banner on the label home page
+audio/                      01-discovery.mp3 … 06-shuumi.mp3
+images/
+  illustrations/            7 project illustrations (web size)
+  archival/                 19 public-domain / openly licensed images
+  manifest.json, manifest.js, CREDITS.md
+docs/unceded/
+  presentation/             unceded-presentation-720p.mp4 and .webm, captions.vtt/.srt, script.md, poster.jpg
+    slides/                 slide-01.png … slide-12.png (the 12 slides in the video)
+    deck/                   AIS460_Presentation.pptx and .pdf (the 11-slide class deck)
+  cue-cards/                unceded-cue-cards-phone.pdf and .md (match the 11-slide deck)
+  booklet/                  unceded-liner-notes.pdf and .md
+  audio-notes/              lyrics.md, tracklist.md
+  illustrations/            the 7 illustrations at full resolution, plus captions.md
+docs/unceded-site-shots/    screenshots of the site
+```
+
+The presentation MP4 is a 720p re-encode of the 1080p original (about 64 MB), kept smaller for the repository. It carries the captions as a subtitle track too. A WebM copy (VP9/Opus) sits next to it for browsers without H.264.
+
+---
+
+# The label site
 
 An AI record label by Vaughn Scott (EyeOverThink®). The artists are the **Dough-Bots**.
 
