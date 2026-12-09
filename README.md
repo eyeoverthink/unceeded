@@ -1,5 +1,13 @@
 # DueLittle Records
 
+## Unceded (AIS 460 final project)
+
+The label's current release is **Unceded: Six Tracks on Land, Law, and LandBack**, Vaughn Scott's final project for AIS 460-01: Power and Politics in American Indian History (Dr. Baligh Ben Taleb, San Francisco State University, Fall 2026). Start at [`unceded/index.html`](unceded/index.html), which the home page features at the top.
+
+- `unceded/` holds the album page, one page per track (liner notes, player, period images), `sources.html`, and `credits.html`. Plain HTML and CSS with one small script; it does not use the store's `app.js`, and every page also opens straight from the file.
+- `audio/01-discovery.mp3` … `audio/06-shuumi.mp3` are the tracks. If a file is missing, its player says "Audio coming Dec 15."
+- `images/illustrations/` holds the illustrations made for this project. `images/archival/` holds public-domain and openly licensed historical images. `images/manifest.json` (mirrored in `images/manifest.js` so the pages work offline) lists each file's title, creator, date, source, archive ID, and license, and `images/CREDITS.md` has the same list as text.
+
 An AI record label by Vaughn Scott (EyeOverThink®). The artists are the **Dough-Bots**.
 
 - Store: records, CDs, MP3s (checkout is a preview; no payments yet)
