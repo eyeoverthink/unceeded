@@ -16,7 +16,7 @@ Land was taken on paper: *Johnson v. M'Intosh* (1823) wrote discovery into prope
 - **Original Tracks** (6): MP3 · 18:46 total running time
 - **Narrated Presentation** (5:07): Video · 12 slides · captions included
 - **Liner-Notes Booklet** (12): PDF · history, sources & bibliography
-- **Interactive Web Album** (Web): `eyeoverthink/duelittle-records`, start at [`unceded/index.html`](unceded/index.html)
+- **Interactive Web Album** (Web): `eyeoverthink/unceeded`, start at [`unceded/index.html`](unceded/index.html)
 - **Phone Cue Cards** (Cue): PDF · presentation speaking cards
 
 ## Quick-access links (Google Drive)
@@ -25,7 +25,7 @@ Land was taken on paper: *Johnson v. M'Intosh* (1823) wrote discovery into prope
 - **Presentation video (1080p):** [unceded-presentation.mp4](https://drive.google.com/file/d/1yjq4awWAHhSIqZ-23eHKDsCZ-4-NVDKV/view?usp=drivesdk)
 - **Liner-notes booklet (12 pages):** [unceded-liner-notes.pdf](https://drive.google.com/file/d/1TINxMCmyna_xMJFYPepxH790WkVZks1P/view?usp=drivesdk)
 - **Project overview (PDF):** [docs/unceded/unceded-project-overview.pdf](docs/unceded/unceded-project-overview.pdf)
-- **Source repository:** [eyeoverthink/duelittle-records](https://github.com/eyeoverthink/duelittle-records)
+- **Source repository:** [eyeoverthink/unceeded](https://github.com/eyeoverthink/unceeded)
 
 ## The six tracks (18:46 total)
 
@@ -94,8 +94,8 @@ I set four rules for this project before I recorded anything, and I kept to them
 You need [Node.js](https://nodejs.org) 18 or newer. There are **no npm dependencies**: the site runs on Node's built-in HTTP server, so `npm install` is optional (it installs nothing).
 
 ```bash
-git clone https://github.com/eyeoverthink/duelittle-records.git
-cd duelittle-records
+git clone https://github.com/eyeoverthink/unceeded.git
+cd unceeded
 npm run start:mock   # serve the site with the mock chat booth (no local AI model needed)
 # or
 npm start            # same server; the label's chat booth uses a local Ollama model if one is running
