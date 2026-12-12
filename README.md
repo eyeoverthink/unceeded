@@ -1,227 +1,124 @@
-# DueLittle Records presents *Unceded*
+# Unceded: Six Tracks on Land, Law, and LandBack
 
-**Unceded: Six Tracks on Land, Law, and LandBack** is the final project of Vaughn D. Scott (eyeoverthink® Productions) for **AIS 460-01: Power and Politics in American Indian History**, taught by **Dr. Baligh Ben Taleb** at **San Francisco State University**, Fall 2026. It's a six-track audio project with a liner-notes booklet, a website, and a recorded class presentation. It's released here on DueLittle Records, Vaughn's AI record label, whose original store and Dough-Bots pages are documented [further down](#the-label-site).
+**Project Overview** · [Download the overview PDF](docs/unceded/unceded-project-overview.pdf)
 
-- **Start here:** [`unceded/index.html`](unceded/index.html) (the album page). The label home page, `index.html`, features it at the top.
-- **Presentation video:** [`docs/unceded/presentation/unceded-presentation-720p.mp4`](docs/unceded/presentation/unceded-presentation-720p.mp4) (5:07, with captions)
-- **Liner-notes booklet:** [`docs/unceded/booklet/unceded-liner-notes.pdf`](docs/unceded/booklet/unceded-liner-notes.pdf) ([Markdown](docs/unceded/booklet/unceded-liner-notes.md))
-- **Image credits:** [`images/CREDITS.md`](images/CREDITS.md)
-
-## Research question and thesis
+AIS 460-01: Power and Politics in American Indian History · Dr. Baligh Ben Taleb · San Francisco State University · Fall 2026  
+Vaughn D. Scott · eyeoverthink® Productions
 
 **Research question.** How did U.S. law turn Native homelands into property only the United States could take, and can the same legal tools bring land back?
 
 **Thesis.** Land return is the correction of a legal fiction, and it works when Native nations lead it.
 
-Land was not only taken by soldiers and settlers. It was taken on paper. In *Johnson v. M'Intosh* (1823), Chief Justice Marshall wrote discovery into American property law: tribes could keep living on their land, but they could only sell it to the United States. Removal, allotment, and termination were all built on that idea. LandBack uses the same paperwork in reverse, through deeds, trusts, treaties, and court rulings, and those tools only work when Native nations are the ones directing them.
+Land was taken on paper: *Johnson v. M'Intosh* (1823) wrote discovery into property law, leaving tribes a “right of occupancy” and the power to sell only to the United States. Removal, allotment, and termination were built on it. LandBack uses the same paperwork in reverse: the City of Eureka’s 2019 deed returning about 200 acres of Tuluwat Island to the Wiyot Tribe, and the Sogorea Te’ Land Trust’s land trust and voluntary Shuumi Land Tax returning land to Lisjan Ohlone care. Deeds, trusts, treaties, and rulings only work when Native nations direct them.
 
-## The six tracks
+## Deliverables at a glance
 
-| # | Track | Era | Length | What it covers | Page |
-|---|---|---|---|---|---|
-| 1 | Discovery | 1452–1823 | 3:20 | Papal bulls, then *Johnson v. M'Intosh* makes discovery U.S. law; tribes are left a "right of occupancy" | [`01-discovery.html`](unceded/01-discovery.html) |
-| 2 | Removal Road | 1830s | 3:00 | The Indian Removal Act (1830); Muscogee (Creek) and Cherokee removal; the Creek treaty promises | [`02-removal-road.html`](unceded/02-removal-road.html) |
-| 3 | Allotment | 1887–1934 | 2:26 | The Dawes Act breaks up reservations; tribal land falls from about 138 million acres to about 48 million by 1934 | [`03-allotment.html`](unceded/03-allotment.html) |
-| 4 | We Hold the Rock | 1969–1971 | 3:20 | Termination and relocation; Indians of All Tribes occupy Alcatraz; Richard Oakes and SF State students | [`04-we-hold-the-rock.html`](unceded/04-we-hold-the-rock.html) |
-| 5 | Hold Them to Their Word | 2020 | 3:20 | *McGirt v. Oklahoma*: the Creek reservation was never disestablished | [`05-hold-them-to-their-word.html`](unceded/05-hold-them-to-their-word.html) |
-| 6 | Shuumi | 2011–now | 3:20 | The Sogorea Te' encampment (2011), the land trust and Shuumi Land Tax (2015); Eureka returns Tuluwat Island to the Wiyot by deed (2019) | [`06-shuumi.html`](unceded/06-shuumi.html) |
+- **Original Tracks** (6): MP3 · 18:46 total running time
+- **Narrated Presentation** (5:07): Video · 12 slides · captions included
+- **Liner-Notes Booklet** (12): PDF · history, sources & bibliography
+- **Interactive Web Album** (Web): `eyeoverthink/duelittle-records`, start at [`unceded/index.html`](unceded/index.html)
+- **Phone Cue Cards** (Cue): PDF · presentation speaking cards
 
-Total running time: 18:46. Track 3 may be replaced with a new take later; dropping a new `audio/03-allotment.mp3` in with the same name is enough.
+## Quick-access links (Google Drive)
+
+- **Google Drive folder:** [all project files](https://drive.google.com/drive/folders/18lAah5Evc2sm2QHmhwTgbapKzqQkTG4G)
+- **Presentation video (1080p):** [unceded-presentation.mp4](https://drive.google.com/file/d/1yjq4awWAHhSIqZ-23eHKDsCZ-4-NVDKV/view?usp=drivesdk)
+- **Liner-notes booklet (12 pages):** [unceded-liner-notes.pdf](https://drive.google.com/file/d/1TINxMCmyna_xMJFYPepxH790WkVZks1P/view?usp=drivesdk)
+- **Project overview (PDF):** [docs/unceded/unceded-project-overview.pdf](docs/unceded/unceded-project-overview.pdf)
+- **Source repository:** [eyeoverthink/duelittle-records](https://github.com/eyeoverthink/duelittle-records)
+
+## The six tracks (18:46 total)
+
+| # | Title | Era | Length | File | Theme | Listen |
+|---|---|---|---|---|---|---|
+| 01 | Discovery | 1452–1823 | 3:20 | `01-discovery.mp3` | Papal bulls, then *Johnson v. M'Intosh* makes discovery U.S. law: tribes are left a “right of occupancy,” and only the U.S. can buy. | [MP3 on Drive](https://drive.google.com/file/d/1nnj0wqqfmZr3w29Nn1z34Hojj-yMSvjP/view?usp=drivesdk) |
+| 02 | Removal Road | 1830s | 3:00 | `02-removal-road.mp3` | The Indian Removal Act (1830) and Muscogee (Creek) and Cherokee removal, and the Creek treaty promises that return in *McGirt*. | [MP3 on Drive](https://drive.google.com/file/d/1r_hZyrwHeTWUgB-5EyZ8Ju-FpJicY-kS/view?usp=drivesdk) |
+| 03 | Allotment | 1887–1934 | 2:26 | `03-allotment.mp3` | The Dawes Act breaks reservations into parcels; tribal land falls from about 138 million acres to about 48 million by 1934. | [MP3 on Drive](https://drive.google.com/file/d/1RA5QQDNy48YI2xWUPzn6T0Hk_obIfmuu/view?usp=drivesdk) |
+| 04 | We Hold the Rock | 1969–1971 | 3:20 | `04-we-hold-the-rock.mp3` | Termination and relocation bring Native people to the Bay Area; Indians of All Tribes, Richard Oakes, and SF State students occupy Alcatraz. | [MP3 on Drive](https://drive.google.com/file/d/1eUBEDF4F5R0rSDsvCvXA99l2Ao8UD6mw/view?usp=drivesdk) |
+| 05 | Hold Them to Their Word | 2020 | 3:20 | `05-hold-them-to-their-word.mp3` | *McGirt v. Oklahoma*: the Creek reservation was never disestablished. The turning point: the law can be made to keep its promises. | [MP3 on Drive](https://drive.google.com/file/d/1ar3MKA8PVb0coT4sGjRfJlo63laOXnc3/view?usp=drivesdk) |
+| 06 | Shuumi | 2011–now | 3:20 | `06-shuumi.mp3` | Sogorea Te’ (2011 occupation, 2015 land trust and Shuumi Land Tax) and Eureka’s 2019 deed of Tuluwat Island to the Wiyot: land back as local action. | [MP3 on Drive](https://drive.google.com/file/d/1SSrk5ocOXn_X7n7hDxxpy3LzrAkp5g4v/view?usp=drivesdk) |
+
+**Note on Track 3, “Allotment” (2:26).** First take; the model stopped at about 2:25 and left about 15 s of silence, which was trimmed.
+
+## Visual walkthrough of the web album
+
+![Album landing page](docs/unceded-site-shots/landing-top.jpg)
+
+**Album landing page.** The front door of the web album: the cover illustration, research question and thesis, and a grid of the six tracks, each linking to its own page. Below this (not shown) the page continues with “Taken on paper,” the artist statement, the ethics statement, “In their own words,” and “Land coming back.”
+
+![Presentation & booklet section](docs/unceded-site-shots/landing-presentation.jpg)
+
+**Presentation & booklet section.** The recorded class presentation (12 slides, 5:07) plays inline with captions, followed by links to the script, captions, slide decks, phone cue cards, and the liner-notes booklet.
+
+![Track 1 · Discovery](docs/unceded-site-shots/track-1-discovery.jpg)
+
+**Track 1 · Discovery.** Each of the six track pages follows the same layout, top to bottom: the original project illustration with its caption (labeled “Illustration made for this project”), the liner notes (The history, Key sources, Nations and people at the center), an audio player for the track, and a “From the archive” grid of 3–4 credited public-domain or openly licensed period images, each with creator, date, source, and license.
+
+![Track 4 · We Hold the Rock](docs/unceded-site-shots/track-4-we-hold-the-rock.jpg)
+
+**Track 4 · We Hold the Rock.** Each of the six track pages follows the same layout, top to bottom: the original project illustration with its caption (labeled “Illustration made for this project”), the liner notes (The history, Key sources, Nations and people at the center), an audio player for the track, and a “From the archive” grid of 3–4 credited public-domain or openly licensed period images, each with creator, date, source, and license.
+
+![Mobile view](docs/unceded-site-shots/landing-mobile.jpg)
+
+**Mobile view.** The album page on a 390 px phone viewport, with no horizontal overflow.
+
+![Image & AI credits page](docs/unceded-site-shots/credits-top.jpg)
+
+**Image & AI credits page.** Audio and AI credits, then an image-credit table generated from `images/manifest.json`: title, creator, date, source URL, archive ID, and license or public-domain basis for all 26 images (19 archival + 7 project illustrations).
 
 ## Ethics statement
 
-From the liner notes:
+I set four rules for this project before I recorded anything, and I kept to them on every track.
 
-1. **No Native songs or ceremonial sounds.** The tracks do not borrow, sample, or imitate Native songs, drums, flutes, chants, or ceremonial sounds.
-2. **Native words only with citation.** When Native people's words appear, in the audio or in the notes, they come from a public, cited source.
-3. **Credit every source.** Every source is in the bibliography ([`unceded/sources.html`](unceded/sources.html)).
-4. **Interviews only with permission.** No new interviews were recorded for this project.
+1. **No Native songs or ceremonial sounds.** The tracks do not borrow, sample, or imitate Native songs, drums, flutes, chants, or ceremonial sounds. Those belong to the nations that carry them, and they are not mine to use as texture.
+2. **Native words only with citation.** When Native people’s words appear, in the audio or in the notes, they come from a public, cited source, like the National Park Service’s Alcatraz oral histories or the Sogorea Te’ Land Trust’s own website, and every quote in the booklet is cited with a page or a URL.
+3. **Credit every source.** Every source I used is in the bibliography at the end of the booklet. Sources I checked online to confirm dates and details are listed separately under “Additional sources,” with URLs.
+4. **Interviews only with permission.** I did not record any new interviews for this project. If I add one later, it will be only with the person’s permission.
 
 > I am not Native, and this project is not a claim to speak for any Native nation. It is my attempt, as a student and a musician, to show what I learned about how land was taken by law and how Native nations are using law to bring it back.
 
-**Images:** there are no AI-generated images of Native people. The seven project illustrations show no people. The archival images are real historical documents, maps, portraits, and photographs that are public domain or openly licensed, and their captions name people only as the source names them. No image shows a ceremony, a sacred object, a burial, or victims of violence.
+## AI disclosure
 
-## AI credits
+- **Music and vocals (all six tracks):** generated with ElevenLabs Music, model `eleven_music_v2_5`. Every singing and speaking voice is AI-generated; no human performer is on the recordings.
+- **No-Native-music constraint:** every generation prompt ended with a hard constraint forbidding Native American music of any kind (no chanting, vocables, powwow or hand drums, flutes, rattles, ceremonial or faux-Indigenous sounds).
+- **Lyrics and spoken-word text:** drafted with AI assistance from the project report and public sources, then edited by Vaughn. In Track 4 the narrator reads one line from the 1969 Indians of All Tribes proclamation, cited in the bibliography.
+- **Illustrations:** the seven project illustrations were made for this project with AI image tools. They are not archival photos and show no people.
+- **Presentation narration:** AI-generated (ElevenLabs).
 
-From the liner notes: music and vocals on all six tracks were generated with ElevenLabs Music (model `eleven_music_v2_5`). Every voice on the recordings is AI-generated; no human performer is on them. Every generation prompt told the model to use no Native music or ceremonial sounds of any kind. The lyrics and spoken-word text were drafted with AI assistance from the project report and public sources, then edited by Vaughn. In Track 4 the narrator reads one line from the 1969 Indians of All Tribes proclamation; those are their words, cited in the bibliography. The illustrations were made for this project with AI image tools. They are not archival photos.
+## Archival image provenance
 
-The presentation narration is AI-generated (ElevenLabs). Per-track prompts and running times are in [`docs/unceded/audio-notes/tracklist.md`](docs/unceded/audio-notes/tracklist.md), and the lyrics are in [`lyrics.md`](docs/unceded/audio-notes/lyrics.md).
+19 public-domain or openly licensed archival images across all six track pages (3–4 per track). Full source and license table for all 26 images (19 archival + 7 project illustrations) in [`images/CREDITS.md`](images/CREDITS.md) and on the site's [Credits page](unceded/credits.html).
 
-## Image credits
+## Run locally (npm)
 
-- 7 **illustrations made for this project** (`images/illustrations/`, web size; full resolution in `docs/unceded/illustrations/` with [`captions.md`](docs/unceded/illustrations/captions.md)).
-- 19 **archival images** (`images/archival/`) from the Library of Congress, the National Archives, the National Park Service, the Metropolitan Museum of Art, the Bureau of American Ethnology, and Wikimedia Commons, all public domain, CC0, CC BY, or CC BY-SA.
-
-Each file's title, creator, date, source URL, archive ID, and license are in [`images/CREDITS.md`](images/CREDITS.md) and [`images/manifest.json`](images/manifest.json), and the [credits page](unceded/credits.html) shows them. CC BY-SA images are shared under the same license.
-
-## View or run it
-
-- **With the server** (Node 18+, no npm dependencies): `npm start`, then open <http://localhost:5317/unceded/index.html>. `npm run start:mock` also works and needs no local model.
-- **Without a server:** open `unceded/index.html` in a browser. Every Unceded page, including the players, the video, and the credits table, works from the file. (Chrome blocks caption files on `file:` pages, so the video plays without captions that way; use the server, or the MP4, which carries them.)
-
-## Folder map
-
-```
-unceded/                    the Unceded site
-  index.html                album page: question, thesis, tracks, statement, ethics, presentation, booklet
-  01-discovery.html … 06-shuumi.html   one page per track: illustration, liner notes, player, archival images
-  sources.html              annotated bibliography and additional sources
-  credits.html              audio/AI credits and the image table (rendered from images/manifest.js)
-  unceded.css, unceded.js   styles; audio fallback and credits table
-  feature.css               the Unceded banner on the label home page
-audio/                      01-discovery.mp3 … 06-shuumi.mp3
-images/
-  illustrations/            7 project illustrations (web size)
-  archival/                 19 public-domain / openly licensed images
-  manifest.json, manifest.js, CREDITS.md
-docs/unceded/
-  presentation/             unceded-presentation-720p.mp4 and .webm, captions.vtt/.srt, script.md, poster.jpg
-    slides/                 slide-01.png … slide-12.png (the 12 slides in the video)
-    deck/                   AIS460_Presentation.pptx and .pdf (the 11-slide class deck)
-  cue-cards/                unceded-cue-cards-phone.pdf and .md (match the 11-slide deck)
-  booklet/                  unceded-liner-notes.pdf and .md
-  audio-notes/              lyrics.md, tracklist.md
-  illustrations/            the 7 illustrations at full resolution, plus captions.md
-docs/unceded-site-shots/    screenshots of the site
-```
-
-The presentation MP4 is a 720p re-encode of the 1080p original (about 64 MB), kept smaller for the repository. It carries the captions as a subtitle track too. A WebM copy (VP9/Opus) sits next to it for browsers without H.264.
-
----
-
-# The label site
-
-An AI record label by Vaughn Scott (EyeOverThink®). The artists are the **Dough-Bots**.
-
-- Store: records, CDs, MP3s (checkout is a preview; no payments yet)
-- First single: *Rising Up (DueLittle Theme)*, made with ACE-Step 1.5 (MIT) on our studio Mac; art by Z-Image Turbo (Apache 2.0)
-- Hand-drawn kit + CSS robots by Vaughn Scott
-
-The HTML pages still open on their own. Chat is a booth on the Dough-Bots page, and the A&R desk is a live multi-agent release plan. If that booth is down, the shop, the player, and the artist pages keep working and the desk says it is offline.
-
-## Run the site
-
-You need Node 18 or newer. There are no npm dependencies. The server is Node's built-in HTTP server: it serves these static files and streams chat as server-sent events. One process, nothing to install beyond Node.
+You need [Node.js](https://nodejs.org) 18 or newer. There are **no npm dependencies**: the site runs on Node's built-in HTTP server, so `npm install` is optional (it installs nothing).
 
 ```bash
-npm start
+git clone https://github.com/eyeoverthink/duelittle-records.git
+cd duelittle-records
+npm run start:mock   # serve the site with the mock chat booth (no local AI model needed)
+# or
+npm start            # same server; the label's chat booth uses a local Ollama model if one is running
 ```
 
-Then open <http://localhost:5317>. Talk to a Dough-Bot on [Artists](http://localhost:5317/artists.html). Watch a release get planned on the [A&R desk](http://localhost:5317/desk.html). Default port is **5317**.
-
-### With Ollama (local model, no API key)
-
-[Ollama](https://ollama.com) has to be running on this machine.
+Then open **<http://localhost:5317/unceded/index.html>** for the Unceded album (the label home page is <http://localhost:5317>). The default port is `5317`; set `PORT` to change it.
 
 ```bash
-ollama pull llama3.2
-cp .env.example .env
-npm start
+npm test             # run the test suite (node --test tests/*.test.js)
 ```
 
-`OLLAMA_BASE_URL` defaults to `http://localhost:11434` and `OLLAMA_MODEL` defaults to `llama3.2`. Change either in `.env`. Do not commit `.env`. There is no paid API and no key to paste.
+`start:mock` sets `LLM_BACKEND=mock` with POSIX shell syntax. On Windows PowerShell, run `$env:LLM_BACKEND="mock"; npm start` instead.
 
-If Ollama is not running, the pages still load. The green room and the A&R desk say the studio brain is asleep.
+**No server?** Open `unceded/index.html` straight in a browser. Every page, the audio players, and the presentation video work from the file (Chrome won't load the caption file on `file:` pages; the server, or the MP4's built-in subtitle track, has them).
 
-### With the mock booth (no model)
+## Where things are
 
-Deterministic replies, so you can demo and test with nothing else installed:
+| Path | What it holds |
+|---|---|
+| `unceded/` | The web album: `index.html`, six track pages, `sources.html`, `credits.html` |
+| `audio/` | `01-discovery.mp3` … `06-shuumi.mp3` |
+| `images/` | `illustrations/` (project art), `archival/` (19 credited images), `manifest.json`, [`CREDITS.md`](images/CREDITS.md) |
+| `docs/unceded/` | [Project overview PDF](docs/unceded/unceded-project-overview.pdf), presentation (720p MP4/WebM, captions, script, slides, class deck), phone cue cards, [liner-notes booklet](docs/unceded/booklet/unceded-liner-notes.pdf), lyrics and tracklist, full-size illustrations |
+| `docs/unceded-site-shots/` | The screenshots above |
+| `index.html`, `shop.html`, `artists.html`, … `server/`, `tests/` | The DueLittle Records label site (store, Dough-Bots, A&R desk, studio) and its Node server |
 
-```bash
-npm run start:mock
-```
-
-That is `LLM_BACKEND=mock`. Set `MOCK_STREAM_MS=40` in the environment if you want the tokens to arrive slowly enough to see.
-
-### Useful environment variables
-
-| Variable | Default | |
-| --- | --- | --- |
-| `PORT` | `5317` | |
-| `LLM_BACKEND` | `ollama` | `ollama` or `mock` |
-| `OLLAMA_BASE_URL` | `http://localhost:11434` | |
-| `OLLAMA_MODEL` | `llama3.2` | |
-| `MEMORY_TURNS` | `8` | how many exchanges a booth session keeps |
-| `COMFYUI_URL` | `http://127.0.0.1:8188` | local ComfyUI |
-| `COMFYUI_CKPT` | `sd_xl_base_1.0.safetensors` | SDXL checkpoint name inside ComfyUI |
-| `PIPER_BIN` | `piper` | Piper executable |
-| `PIPER_MODEL` | empty | path to a Piper `.onnx` voice |
-| `FFMPEG_BIN` | `ffmpeg` | teaser cutter |
-
-Copy `.env.example` to `.env`. Real environment variables win over the file.
-
-### Tests
-
-```bash
-npm test
-```
-
-## Architecture
-
-```
-agents/personas.json     Dough-Bot name, voice, backstory. Add a character by adding an object.
-agents/ar-roles.json     Planner, bio, cover concept, promo, critic. Prompts live here.
-agents/catalog.json      Records and tracks the desk can plan.
-server/index.js          one command: static files + /api
-server/llm/              ollama | mock, same stream() interface
-server/agents/character  stage 1 chat
-server/agents/ar-desk    stage 2 release desk
-server/agents/studio     stage 3 cover, voice, teaser
-server/receipts.js       stage 4 stub (every model output already calls append)
-server/memory.js         short-term transcript, per artist and session
-chat.js                  green room on artists.html
-desk.js                  A&R desk on desk.html
-```
-
-Stages 1–3 are live. `GET /api/stages` describes all four. `GET /api/receipts` still answers **501**. Chat, the desk, and the studio share the LLM stream, the SSE framing, and the receipt hook. Generated sleeves, tones, and teasers land in `generated-assets/`, which is gitignored.
-
-### A&R desk
-
-`POST /api/ar` with `{ artistId, albumId, track, brief }` streams the packet:
-
-1. **Planner** writes the plan and assigns the three tasks.
-2. **Bio, cover concept, and promo** run in parallel. The cover concept is an SDXL prompt for the later ComfyUI job.
-3. **Critic** scores them. It can send revision notes back once. The next critic pass signs off. There is no second loop.
-
-Events are `step-start`, `delta`, `step-done` (agent name, role, and `ms`), then `revise` if needed, then `done`. On the mock booth the promo one-liner leaves the track title out, the critic sends it back, and the rewrite leads with the title. `MOCK_STREAM_MS=40` makes that easy to watch.
-
-```bash
-curl -N -X POST http://localhost:5317/api/ar \
-  -H 'content-type: application/json' \
-  -d '{"artistId":"lavender-loop","albumId":"moon-tapes","track":"Crescent Nap","brief":"late-night single for the cassette crowd"}'
-```
-
-1. **Characters.** `POST /api/chat` with `{ artistId, message, sessionId }` streams `session`, `delta`, and `done` events. Memory is the last few turns for that session, in the server process. The browser also keeps the visible transcript in `localStorage`. Clearing the chat deletes both.
-2. **A&R desk.** Planner, then bio / cover concept / promo copy in parallel, then a critic with one revision cap. Each output calls `receipts.append()`.
-3. **Studio.** Cover, Piper intro, and an ffmpeg teaser. See below. Each output calls `receipts.append()`.
-4. **Verified receipts.** `append()` already runs after each chat reply, desk output, and studio output, and returns an empty signature. The real log will be an Ed25519-signed hash chain, viewable from `GET /api/receipts`. The signing key stays on the machine and is never committed.
-
-### Studio
-
-After the critic signs a packet, **Send to Studio** opens [the studio](http://localhost:5317/studio.html) with that artist, record, track, and cover prompt. You can also open the page and pick a record yourself.
-
-`POST /api/studio` streams `step-start`, `delta`, and `step-done` for cover, voice, then teaser.
-
-With your own tools (no keys, nothing leaves the machine):
-
-```bash
-# ComfyUI running, SDXL checkpoint installed under that name
-# Piper installed, PIPER_MODEL pointing at a local .onnx voice
-cp .env.example .env
-# then set COMFYUI_URL, COMFYUI_CKPT, PIPER_BIN, PIPER_MODEL, FFMPEG_BIN
-npm start
-```
-
-`LLM_BACKEND=mock` does not call ComfyUI or Piper. The sleeve is a paper PNG, the intro is the Dough-Bot's line plus a tone, and ffmpeg cuts a teaser from those if `ffmpeg` is on the PATH. Every fallback is labeled on the card. If ffmpeg is missing, the teaser card says so and the other two previews still work.
-
-```bash
-npm run start:mock
-```
-
-Chat API, short version:
-
-```bash
-curl -N -X POST http://localhost:5317/api/chat \
-  -H 'content-type: application/json' \
-  -d '{"artistId":"ink-cloud","message":"is it raining?","sessionId":"demo"}'
-```
