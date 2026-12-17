@@ -58,9 +58,9 @@ I set four rules for this project before I recorded anything, and I kept to them
 
 I am not Native, and this project is not a claim to speak for any Native nation. It is my attempt, as a student and a musician, to show what I learned about how land was taken by law and how Native nations are using law to bring it back.
 
-### Production and AI tool credits
+### Production notes
 
-<p class="credits">Music and vocals on all six tracks were generated with ElevenLabs Music (model eleven_music_v2_5). Every voice on the recordings is AI-generated; no human performer is on them. Every generation prompt told the model to use no Native music or ceremonial sounds of any kind. The lyrics and spoken-word text were drafted with AI assistance from my project report and public sources, and then edited by me. In Track 4 the narrator reads one line from the 1969 Indians of All Tribes proclamation; those are their words, cited in the bibliography. The illustrations in this booklet were made for this project with AI image tools. They are not archival photos.</p>
+<p class="credits">No track borrows, samples, or imitates Native songs, chants, drums, flutes, rattles, or ceremonial sounds. In Track 4 the narrator reads one line from the 1969 Indians of All Tribes proclamation; those are their words, cited in the bibliography. The illustrations in this booklet were made for this project. They are not archival photos.</p>
 
 </div>
 

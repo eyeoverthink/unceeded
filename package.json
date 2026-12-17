@@ -1,8 +1,8 @@
 {
-  "name": "duelittle-records",
+  "name": "unceded",
   "private": true,
   "type": "module",
-  "description": "DueLittle Records — static Dough-Bot storefront plus a local character-agent booth.",
+  "description": "Unceded: Six Tracks on Land, Law, and LandBack. AIS 460 final project (SF State, Fall 2026): web album, tracks, booklet, and presentation.",
   "engines": {
     "node": ">=18"
   },

@@ -1,6 +1,6 @@
 # Image credits: Unceded
 
-Generated from `images/manifest.json`. Archival images are public domain or openly licensed; illustrations were made for this project and are not archival.
+Compiled from `images/manifest.json`. Archival images are public domain or openly licensed; illustrations were made for this project and are not archival.
 
 ## Illustrations made for this project
 

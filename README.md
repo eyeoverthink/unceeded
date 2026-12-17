@@ -1,9 +1,14 @@
 # Unceded: Six Tracks on Land, Law, and LandBack
 
-**Project Overview** · [Download the overview PDF](docs/unceded/unceded-project-overview.pdf)
+**Vaughn D. Scott** · Final Project  
+AIS 460-01: Power and Politics in American Indian History  
+Dr. Baligh Ben Taleb · San Francisco State University · Fall 2026
 
-AIS 460-01: Power and Politics in American Indian History · Dr. Baligh Ben Taleb · San Francisco State University · Fall 2026  
-Vaughn D. Scott · eyeoverthink® Productions
+> **Start here:** open the [project overview (PDF)](docs/unceded/unceded-project-overview.pdf), watch the [presentation video](https://drive.google.com/file/d/1yjq4awWAHhSIqZ-23eHKDsCZ-4-NVDKV/view?usp=drivesdk), or browse the web album at [`unceded/index.html`](unceded/index.html).
+
+---
+
+## Research question and thesis
 
 **Research question.** How did U.S. law turn Native homelands into property only the United States could take, and can the same legal tools bring land back?
 
@@ -11,60 +16,54 @@ Vaughn D. Scott · eyeoverthink® Productions
 
 Land was taken on paper: *Johnson v. M'Intosh* (1823) wrote discovery into property law, leaving tribes a “right of occupancy” and the power to sell only to the United States. Removal, allotment, and termination were built on it. LandBack uses the same paperwork in reverse: the City of Eureka’s 2019 deed returning about 200 acres of Tuluwat Island to the Wiyot Tribe, and the Sogorea Te’ Land Trust’s land trust and voluntary Shuumi Land Tax returning land to Lisjan Ohlone care. Deeds, trusts, treaties, and rulings only work when Native nations direct them.
 
-## Deliverables at a glance
+## Deliverables
 
-- **Original Tracks** (6): MP3 · 18:46 total running time
-- **Narrated Presentation** (5:07): Video · 12 slides · captions included
-- **Liner-Notes Booklet** (12): PDF · history, sources & bibliography
-- **Interactive Web Album** (Web): `eyeoverthink/unceeded`, start at [`unceded/index.html`](unceded/index.html)
-- **Phone Cue Cards** (Cue): PDF · presentation speaking cards
+| Deliverable | Format | Open it |
+|---|---|---|
+| Six original tracks | MP3 · 18:46 total | [Google Drive folder](https://drive.google.com/drive/folders/18lAah5Evc2sm2QHmhwTgbapKzqQkTG4G) · [`audio/`](audio/) |
+| Narrated presentation | Video · 5:07 · captions | [1080p on Drive](https://drive.google.com/file/d/1yjq4awWAHhSIqZ-23eHKDsCZ-4-NVDKV/view?usp=drivesdk) · [720p in repo](docs/unceded/presentation/unceded-presentation-720p.mp4) · [script](docs/unceded/presentation/script.md) |
+| Liner-notes booklet | PDF · 12 pages | [On Drive](https://drive.google.com/file/d/1TINxMCmyna_xMJFYPepxH790WkVZks1P/view?usp=drivesdk) · [in repo](docs/unceded/booklet/unceded-liner-notes.pdf) |
+| Interactive web album | HTML | [`unceded/index.html`](unceded/index.html) |
+| Class slide deck | PDF / PPTX | [PDF](docs/unceded/presentation/deck/AIS460_Presentation.pdf) · [PPTX](docs/unceded/presentation/deck/AIS460_Presentation.pptx) |
+| Presentation cue cards | PDF | [cue cards](docs/unceded/cue-cards/unceded-cue-cards-phone.pdf) |
+| Project overview | PDF | [overview](docs/unceded/unceded-project-overview.pdf) |
 
-## Quick-access links (Google Drive)
+## The six tracks
 
-- **Google Drive folder:** [all project files](https://drive.google.com/drive/folders/18lAah5Evc2sm2QHmhwTgbapKzqQkTG4G)
-- **Presentation video (1080p):** [unceded-presentation.mp4](https://drive.google.com/file/d/1yjq4awWAHhSIqZ-23eHKDsCZ-4-NVDKV/view?usp=drivesdk)
-- **Liner-notes booklet (12 pages):** [unceded-liner-notes.pdf](https://drive.google.com/file/d/1TINxMCmyna_xMJFYPepxH790WkVZks1P/view?usp=drivesdk)
-- **Project overview (PDF):** [docs/unceded/unceded-project-overview.pdf](docs/unceded/unceded-project-overview.pdf)
-- **Source repository:** [eyeoverthink/unceeded](https://github.com/eyeoverthink/unceeded)
+| # | Title | Era | Length | What it covers | Listen |
+|---|---|---|---|---|---|
+| 01 | Discovery | 1452–1823 | 3:20 | Papal bulls, then *Johnson v. M'Intosh* makes discovery U.S. law: tribes are left a “right of occupancy,” and only the U.S. can buy. | [MP3](https://drive.google.com/file/d/1nnj0wqqfmZr3w29Nn1z34Hojj-yMSvjP/view?usp=drivesdk) |
+| 02 | Removal Road | 1830s | 3:00 | The Indian Removal Act (1830), Muscogee (Creek) and Cherokee removal, and the Creek treaty promises that return in *McGirt*. | [MP3](https://drive.google.com/file/d/1r_hZyrwHeTWUgB-5EyZ8Ju-FpJicY-kS/view?usp=drivesdk) |
+| 03 | Allotment | 1887–1934 | 2:26 | The Dawes Act breaks reservations into parcels; tribal land falls from about 138 million acres to about 48 million by 1934. | [MP3](https://drive.google.com/file/d/1RA5QQDNy48YI2xWUPzn6T0Hk_obIfmuu/view?usp=drivesdk) |
+| 04 | We Hold the Rock | 1969–1971 | 3:20 | Termination and relocation bring Native people to the Bay Area; Indians of All Tribes, Richard Oakes, and SF State students occupy Alcatraz. | [MP3](https://drive.google.com/file/d/1eUBEDF4F5R0rSDsvCvXA99l2Ao8UD6mw/view?usp=drivesdk) |
+| 05 | Hold Them to Their Word | 2020 | 3:20 | *McGirt v. Oklahoma*: the Creek reservation was never disestablished. The law can be made to keep its promises. | [MP3](https://drive.google.com/file/d/1ar3MKA8PVb0coT4sGjRfJlo63laOXnc3/view?usp=drivesdk) |
+| 06 | Shuumi | 2011–now | 3:20 | Sogorea Te’ (2011 occupation, 2015 land trust and Shuumi Land Tax) and Eureka’s 2019 deed of Tuluwat Island to the Wiyot: land back as local action. | [MP3](https://drive.google.com/file/d/1SSrk5ocOXn_X7n7hDxxpy3LzrAkp5g4v/view?usp=drivesdk) |
 
-## The six tracks (18:46 total)
+Lyrics and sources for every track: [`lyrics.md`](docs/unceded/audio-notes/lyrics.md) · tracklist: [`tracklist.md`](docs/unceded/audio-notes/tracklist.md)
 
-| # | Title | Era | Length | File | Theme | Listen |
-|---|---|---|---|---|---|---|
-| 01 | Discovery | 1452–1823 | 3:20 | `01-discovery.mp3` | Papal bulls, then *Johnson v. M'Intosh* makes discovery U.S. law: tribes are left a “right of occupancy,” and only the U.S. can buy. | [MP3 on Drive](https://drive.google.com/file/d/1nnj0wqqfmZr3w29Nn1z34Hojj-yMSvjP/view?usp=drivesdk) |
-| 02 | Removal Road | 1830s | 3:00 | `02-removal-road.mp3` | The Indian Removal Act (1830) and Muscogee (Creek) and Cherokee removal, and the Creek treaty promises that return in *McGirt*. | [MP3 on Drive](https://drive.google.com/file/d/1r_hZyrwHeTWUgB-5EyZ8Ju-FpJicY-kS/view?usp=drivesdk) |
-| 03 | Allotment | 1887–1934 | 2:26 | `03-allotment.mp3` | The Dawes Act breaks reservations into parcels; tribal land falls from about 138 million acres to about 48 million by 1934. | [MP3 on Drive](https://drive.google.com/file/d/1RA5QQDNy48YI2xWUPzn6T0Hk_obIfmuu/view?usp=drivesdk) |
-| 04 | We Hold the Rock | 1969–1971 | 3:20 | `04-we-hold-the-rock.mp3` | Termination and relocation bring Native people to the Bay Area; Indians of All Tribes, Richard Oakes, and SF State students occupy Alcatraz. | [MP3 on Drive](https://drive.google.com/file/d/1eUBEDF4F5R0rSDsvCvXA99l2Ao8UD6mw/view?usp=drivesdk) |
-| 05 | Hold Them to Their Word | 2020 | 3:20 | `05-hold-them-to-their-word.mp3` | *McGirt v. Oklahoma*: the Creek reservation was never disestablished. The turning point: the law can be made to keep its promises. | [MP3 on Drive](https://drive.google.com/file/d/1ar3MKA8PVb0coT4sGjRfJlo63laOXnc3/view?usp=drivesdk) |
-| 06 | Shuumi | 2011–now | 3:20 | `06-shuumi.mp3` | Sogorea Te’ (2011 occupation, 2015 land trust and Shuumi Land Tax) and Eureka’s 2019 deed of Tuluwat Island to the Wiyot: land back as local action. | [MP3 on Drive](https://drive.google.com/file/d/1SSrk5ocOXn_X7n7hDxxpy3LzrAkp5g4v/view?usp=drivesdk) |
+## Visual walkthrough
 
-**Note on Track 3, “Allotment” (2:26).** First take; the model stopped at about 2:25 and left about 15 s of silence, which was trimmed.
-
-## Visual walkthrough of the web album
+**Album landing page:** the cover illustration, research question, thesis, and the six tracks.
 
 ![Album landing page](docs/unceded-site-shots/landing-top.jpg)
 
-**Album landing page.** The front door of the web album: the cover illustration, research question and thesis, and a grid of the six tracks, each linking to its own page. Below this (not shown) the page continues with “Taken on paper,” the artist statement, the ethics statement, “In their own words,” and “Land coming back.”
+**Presentation and booklet:** the recorded class presentation plays inline with captions, followed by the script, slide deck, cue cards, and booklet.
 
-![Presentation & booklet section](docs/unceded-site-shots/landing-presentation.jpg)
+![Presentation and booklet section](docs/unceded-site-shots/landing-presentation.jpg)
 
-**Presentation & booklet section.** The recorded class presentation (12 slides, 5:07) plays inline with captions, followed by links to the script, captions, slide decks, phone cue cards, and the liner-notes booklet.
+**Track pages:** each track page opens with its illustration and caption, then the liner notes (the history, key sources, and the nations and people at the center), the audio player, and a “From the archive” grid of 3–4 credited period images.
 
 ![Track 1 · Discovery](docs/unceded-site-shots/track-1-discovery.jpg)
 
-**Track 1 · Discovery.** Each of the six track pages follows the same layout, top to bottom: the original project illustration with its caption (labeled “Illustration made for this project”), the liner notes (The history, Key sources, Nations and people at the center), an audio player for the track, and a “From the archive” grid of 3–4 credited public-domain or openly licensed period images, each with creator, date, source, and license.
-
 ![Track 4 · We Hold the Rock](docs/unceded-site-shots/track-4-we-hold-the-rock.jpg)
 
-**Track 4 · We Hold the Rock.** Each of the six track pages follows the same layout, top to bottom: the original project illustration with its caption (labeled “Illustration made for this project”), the liner notes (The history, Key sources, Nations and people at the center), an audio player for the track, and a “From the archive” grid of 3–4 credited public-domain or openly licensed period images, each with creator, date, source, and license.
+**Mobile view:** the album on a phone-sized screen.
 
-![Mobile view](docs/unceded-site-shots/landing-mobile.jpg)
+<img src="docs/unceded-site-shots/landing-mobile.jpg" alt="Mobile view" width="320">
 
-**Mobile view.** The album page on a 390 px phone viewport, with no horizontal overflow.
+**Credits page:** a source and license table for all 26 images.
 
-![Image & AI credits page](docs/unceded-site-shots/credits-top.jpg)
-
-**Image & AI credits page.** Audio and AI credits, then an image-credit table generated from `images/manifest.json`: title, creator, date, source URL, archive ID, and license or public-domain basis for all 26 images (19 archival + 7 project illustrations).
+![Credits page](docs/unceded-site-shots/credits-top.jpg)
 
 ## Ethics statement
 
@@ -77,48 +76,33 @@ I set four rules for this project before I recorded anything, and I kept to them
 
 > I am not Native, and this project is not a claim to speak for any Native nation. It is my attempt, as a student and a musician, to show what I learned about how land was taken by law and how Native nations are using law to bring it back.
 
-## AI disclosure
+## Images and sources
 
-- **Music and vocals (all six tracks):** generated with ElevenLabs Music, model `eleven_music_v2_5`. Every singing and speaking voice is AI-generated; no human performer is on the recordings.
-- **No-Native-music constraint:** every generation prompt ended with a hard constraint forbidding Native American music of any kind (no chanting, vocables, powwow or hand drums, flutes, rattles, ceremonial or faux-Indigenous sounds).
-- **Lyrics and spoken-word text:** drafted with AI assistance from the project report and public sources, then edited by Vaughn. In Track 4 the narrator reads one line from the 1969 Indians of All Tribes proclamation, cited in the bibliography.
-- **Illustrations:** the seven project illustrations were made for this project with AI image tools. They are not archival photos and show no people.
-- **Presentation narration:** AI-generated (ElevenLabs).
+- **Illustrations (7):** made for this project. They are not archival photos and do not depict real people.
+- **Archival images (19):** public-domain or openly licensed (CC0, CC BY, CC BY-SA) documents, maps, portraits, and photographs, 3–4 per track, each credited with creator, date, source, and license.
+- Full image table: [`images/CREDITS.md`](images/CREDITS.md) and the site’s [credits page](unceded/credits.html). Bibliography: the booklet and the site’s [sources page](unceded/sources.html).
 
-## Archival image provenance
+## Run the web album locally
 
-19 public-domain or openly licensed archival images across all six track pages (3–4 per track). Full source and license table for all 26 images (19 archival + 7 project illustrations) in [`images/CREDITS.md`](images/CREDITS.md) and on the site's [Credits page](unceded/credits.html).
+No server is required: open `unceded/index.html` in any browser.
 
-## Run locally (npm)
-
-You need [Node.js](https://nodejs.org) 18 or newer. There are **no npm dependencies**: the site runs on Node's built-in HTTP server, so `npm install` is optional (it installs nothing).
+To serve it locally instead, install [Node.js](https://nodejs.org) 18 or newer (there are no npm dependencies) and run:
 
 ```bash
 git clone https://github.com/eyeoverthink/unceeded.git
 cd unceeded
-npm run start:mock   # serve the site with the mock chat booth (no local AI model needed)
-# or
-npm start            # same server; the label's chat booth uses a local Ollama model if one is running
+npm start
 ```
 
-Then open **<http://localhost:5317/unceded/index.html>** for the Unceded album (the label home page is <http://localhost:5317>). The default port is `5317`; set `PORT` to change it.
+Then open **<http://localhost:5317/unceded/index.html>**. Set `PORT` to use a different port. `npm test` runs the test suite.
 
-```bash
-npm test             # run the test suite (node --test tests/*.test.js)
-```
+## Repository layout
 
-`start:mock` sets `LLM_BACKEND=mock` with POSIX shell syntax. On Windows PowerShell, run `$env:LLM_BACKEND="mock"; npm start` instead.
-
-**No server?** Open `unceded/index.html` straight in a browser. Every page, the audio players, and the presentation video work from the file (Chrome won't load the caption file on `file:` pages; the server, or the MP4's built-in subtitle track, has them).
-
-## Where things are
-
-| Path | What it holds |
+| Path | Contents |
 |---|---|
 | `unceded/` | The web album: `index.html`, six track pages, `sources.html`, `credits.html` |
-| `audio/` | `01-discovery.mp3` … `06-shuumi.mp3` |
-| `images/` | `illustrations/` (project art), `archival/` (19 credited images), `manifest.json`, [`CREDITS.md`](images/CREDITS.md) |
-| `docs/unceded/` | [Project overview PDF](docs/unceded/unceded-project-overview.pdf), presentation (720p MP4/WebM, captions, script, slides, class deck), phone cue cards, [liner-notes booklet](docs/unceded/booklet/unceded-liner-notes.pdf), lyrics and tracklist, full-size illustrations |
+| `audio/` | The six tracks, `01-discovery.mp3` … `06-shuumi.mp3` |
+| `images/` | `illustrations/`, `archival/` (19 credited images), `manifest.json`, `CREDITS.md` |
+| `docs/unceded/` | Overview PDF, presentation (video, captions, script, slides, deck), cue cards, booklet, lyrics, tracklist, full-size illustrations |
 | `docs/unceded-site-shots/` | The screenshots above |
-| `index.html`, `shop.html`, `artists.html`, … `server/`, `tests/` | The DueLittle Records label site (store, Dough-Bots, A&R desk, studio) and its Node server |
-
+| `server/`, `tests/`, root `*.html` | The small Node server that serves the site locally, its tests, and the host label site |

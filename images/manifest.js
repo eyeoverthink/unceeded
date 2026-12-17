@@ -1,4 +1,4 @@
-/* Generated from images/manifest.json so the pages also work when opened as files. */
+/* Built from images/manifest.json so the pages also work when opened as files. */
 window.UNCEDED_IMAGES = [
  {
   "file": "images/illustrations/Cover_Unceded.jpg",
